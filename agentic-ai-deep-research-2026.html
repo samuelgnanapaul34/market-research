@@ -39,6 +39,7 @@
   .h-hot{background:#fdeaea;color:var(--bad)}
   .h-open{background:#e7f5ec;color:var(--good)}
   .h-emrg{background:#eef0f4;color:var(--muted)}
+  .h-closed{background:#e9e2ee;color:#5b3f78}
   .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:10px 0}
   .callout{background:#eef6fb;border-left:4px solid var(--accent);padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0}
   .callout.win{background:#ecf7f0;border-color:var(--good)}
@@ -79,7 +80,7 @@
 <header class="top">
   <span class="kick">Detailed market study · No constraints · explained simply</span>
   <h1>Agentic AI — The State of the Market, Mid-2026</h1>
-  <div class="sub">Funding, company values, revenues and open-area analysis across the full industry · prepared 23 June 2026 · all figures gathered via live web search</div>
+  <div class="sub">Funding, company values, revenues and open-area analysis across the full industry · prepared 23 June 2026 · <strong>section 6 revised 22 August 2026</strong> · all figures gathered via live web search</div>
 </header>
 
 <p class="lead">This is a full sweep of the "agentic AI" opportunity space, taken purely as a theme. Every funding and valuation figure below was pulled from live web search and is referenced. The single big message: <strong>money is concentrating into a few giant companies, raw AI "intelligence" is becoming a cheap commodity, and the lasting value is shifting to the layers that make agents safe enough to actually use in production — trust, identity, memory, governance, testing — and to deep industry-specific products.</strong></p>
@@ -198,12 +199,26 @@
 <p>The standards for agents that buy and pay on their own are forming fast — and being led by the big platforms, not by startups:</p>
 <table>
   <tr><th>Standard / product</th><th>Backed by</th><th>What it is</th></tr>
-  <tr><td><strong>ACP</strong> (Agentic Commerce Protocol)</td><td>Stripe + OpenAI</td><td>A standard for agent-driven checkout/buying</td></tr>
-  <tr><td><strong>AP2</strong> (Agent Payments Protocol)</td><td>Google (+ Coinbase, MetaMask)</td><td>How an agent gets <em>permission</em> to pay (not the money-movement itself)</td></tr>
+  <tr><td><strong>ACP</strong> (Agentic Commerce Protocol)</td><td>Stripe + OpenAI</td><td>A standard for agent-driven checkout/buying. Live in ChatGPT since Sept&nbsp;2025; broadened Feb&nbsp;2026 (4% merchant fee); in Mar&nbsp;2026 ChatGPT shifted the emphasis from in-chat checkout to ACP-powered <em>product discovery</em> with Walmart, Target, Best Buy and others. Open spec (Apache&nbsp;2.0).</td></tr>
+  <tr><td><strong>UCP</strong> (Universal Commerce Protocol)</td><td>Google + Shopify</td><td>The competing standard, launched at NRF on 11&nbsp;Jan&nbsp;2026 with 20+ retailers behind it (Home Depot, Best Buy, Macy's). Most brands will end up supporting both.</td></tr>
+  <tr><td><strong>AP2</strong> (Agent Payments Protocol)</td><td>Google, Mastercard, PayPal (FIDO-governed)</td><td>How an agent gets <em>permission</em> to pay (not the money-movement itself). 60+ partners.</td></tr>
   <tr><td><strong>x402</strong></td><td>Coinbase (Stripe joined Feb'26)</td><td>Instant digital-currency payments over the web</td></tr>
   <tr><td><strong>Bedrock AgentCore Payments</strong></td><td>Amazon Web Services (trial, May'26)</td><td>Managed wallets, spending limits and audit trail for agents</td></tr>
+  <tr><td><strong>Card-network programmes</strong> <span class="heat h-closed">NEW SINCE JUNE</span></td><td>Visa · Mastercard · American Express</td><td>Visa <em>Agentic Ready</em> went global Apr&nbsp;2026 (plus a Trusted Agent Protocol); Mastercard <em>Agent Pay</em> published agentic "rules of the road" and ran Europe's first live regulated agent payment with Santander in Mar&nbsp;2026; Amex launched <em>ACE</em> in Mar&nbsp;2026 with the first consumer-protection programme for agentic commerce.</td></tr>
 </table>
-<div class="callout warn"><strong>A word of caution:</strong> when Stripe, Google, Coinbase and Amazon are setting the standard, the basic "rail" itself is not a startup opportunity. The openings are <em>around</em> it — verification ("check first, pay later"), spending control, reconciliation, fraud detection, and buying-tools for merchants.</div>
+<div class="callout warn"><strong>A word of caution (as written in June):</strong> when Stripe, Google, Coinbase and Amazon are setting the standard, the basic "rail" itself is not a startup opportunity. The openings are <em>around</em> it — verification ("check first, pay later"), spending control, reconciliation, fraud detection, and buying-tools for merchants.</div>
+
+<h3 style="margin-top:26px">Update · 22 August 2026 — the openings beside the rail have closed, and this is not ground for us</h3>
+<p>Two months on, that caution needs a correction, and the correction is more useful than the original advice was. The space <em>beside</em> the rail is no longer open either — <strong>the card networks absorbed it themselves rather than leaving it to startups:</strong></p>
+<ul>
+  <li><strong>Amex ACE</strong> (Mar'26) shipped the first consumer-protection programme for agentic commerce <em>and</em> a commitment to cover erroneous purchases made by registered agents on its network — which removes the sharpest pain a startup in this space would have sold into.</li>
+  <li><strong>Visa</strong> took Agentic Ready global in Apr'26 and added a Trusted Agent Protocol; <strong>Mastercard</strong> published its agentic rules and proved the flow inside a regulated bank.</li>
+  <li><strong>Stripe</strong> bundles secure credentials, merchant authentication, spending controls and approval workflows into its Agentic Commerce Suite and Issuing — free with the rail, as platform features usually are.</li>
+  <li>The independent layer is already <strong>roughly 60 companies deep</strong> (Skyfire, Natural, SolvaPay, Allowance and Nevermined among them), so even the leftovers are contested.</li>
+  <li>The one genuinely unsolved piece — <strong>evidence and liability when an agent's purchase is disputed</strong> — is real (chargeback volume is forecast to rise 24% to 324M a year by 2028, and no framework yet says who pays) but it is already being worked by the dispute incumbents: Chargebacks911, Chargeflow, Justt and Darwinium are all publishing on it, which is what "building it" looks like six months out.</li>
+</ul>
+<div class="callout warn"><strong>Why this is not the right thing for us.</strong> Scored on the same 12-factor lens used for every other candidate in this programme, the trust-layer wedge comes out at <strong>29/60 raw (41.5/85 weighted)</strong> — below the 36 floor, against a 46+ bar for anything worth active validation. Four things sink it: <em>no clear buyer</em> (merchant risk lead, CFO, or the agent-builder's platform engineer are three different products); <em>deep, regulated integration</em> through PCI and card-network certification, which is the opposite of easy-to-buy; <em>suppressed pricing</em>, because the networks give the same capability away with the rail; and <em>no domain advantage</em> — this is payments and fraud infrastructure, where years of specialist credibility decide who gets trusted, and a lean team without that background starts behind. Demand is also deferrable: agent-initiated volume is still small and nothing forces a purchase this quarter.</div>
+<p>The general lesson is one this study already makes elsewhere, now with a concrete example attached: <strong>the hottest theme attracts the most capital and leaves the least room.</strong> "Beside the rail" was only open for as long as it took the networks to look at it. Worth noting too that these protocols are <em>sell-side</em> — they change how a shop is bought <em>from</em>, not how a buying team purchases — so they neither threaten nor help work aimed at the purchasing side of a retailer.</p>
 
 <!-- ============ WHITESPACE ============ -->
 <h2 id="whitespace"><span class="layerno">7</span>Open areas — where money is NOT yet piled up</h2>
@@ -213,7 +228,7 @@
   <tr><td><strong>"Agent-as-a-service" for small businesses</strong></td><td class="num"><span class="heat h-open">OPEN</span></td><td>A managed agent that runs one back-office task end-to-end, sold as a <em>result</em>, not as software. Under-served below the big-enterprise level.</td></tr>
   <tr><td><strong>Governance for industry agents</strong></td><td class="num"><span class="heat h-open">OPEN</span></td><td>Governance market growing $418M → $3.6B by '33; real-time control scarce; regulated-industry compliance (healthcare/finance) is under-built.</td></tr>
   <tr><td><strong>"Make the pilot succeed" tooling</strong></td><td class="num"><span class="heat h-open">OPEN</span></td><td>Directly attacks the 86% trial-failure rate — the single biggest blocker to adoption.</td></tr>
-  <tr><td><strong>Trust layer for agent payments</strong></td><td class="num"><span class="heat h-emrg">EMERGING</span></td><td>"Check first, pay later," spending control, reconciliation around the new payment standards.</td></tr>
+  <tr><td><strong>Trust layer for agent payments</strong></td><td class="num"><span class="heat h-closed">CLAIMED</span></td><td><s>"Check first, pay later," spending control, reconciliation around the new payment standards.</s> <strong>Reassessed 22 Aug 2026:</strong> taken by Visa, Mastercard, Amex and Stripe, with ~60 startups on the remainder — scored 29/60 and set aside. See the <a href="#payments">§6 update</a>.</td></tr>
   <tr><td><strong>Manufacturing / industrial operations</strong></td><td class="num"><span class="heat h-emrg">EMERGING</span></td><td>80% of manufacturing bosses plan agentic spend, yet very few independent products exist — mostly just SAP/Microsoft features.</td></tr>
   <tr><td><strong>Physical-world / robotics agents</strong></td><td class="num"><span class="heat h-emrg">EMERGING</span></td><td>A capital-heavy frontier; agents driving machines / field hardware.</td></tr>
 </table>
@@ -244,13 +259,13 @@
     <li><strong>Money is concentrating.</strong> Fewer but bigger deals (avg $155M) into the leaders. The headline categories (coding, support, voice, legal, medical notes) are closed to small teams.</li>
     <li><strong>The "trust gap" is the richest infrastructure opening.</strong> 86% trial failure, 60% governance gap, only 7% confident in their agent controls → identity, governance, testing and security are funded <em>and</em> still have open niches (especially governance &amp; agent-identity).</li>
     <li><strong>Industry depth beats industry breadth.</strong> 54.6% of money is industry-specific, but each big industry already has two leaders. The room is in <em>unglamorous, scattered, or old-system-bound</em> industries (manufacturing, construction, procurement, retail operations, companies stuck on legacy systems).</li>
-    <li><strong>Do not build the "rail" — build beside it.</strong> The payment standards and the buying side are owned by Stripe/Google/Coinbase/Amazon. Verification, governance and merchant tools around them are open.</li>
+    <li><strong>Do not build the "rail" — and, since August 2026, do not assume the space beside it is open either.</strong> The payment standards are owned by Stripe/Google/Coinbase/Amazon, and the card networks have since taken verification, spending control and purchase liability for themselves (<a href="#payments">§6 update</a>). Governance for industry agents remains the more durable of the openings named here.</li>
     <li><strong>The single best risk-adjusted shape for a lean team:</strong> a deep agent in a boring/old-system/regulated industry (a strong moat behind friction) — or a trust-gap supporting tool that the big players above will want to buy.</li>
   </ol>
 </div>
 
 <footer>
-  Study prepared 23 June 2026 via live web search. Market sizes are analyst estimates and vary by method; revenue (ARR) figures are third-party estimates (Sacra, AgentMarketCap, New Market Pitch) unless confirmed by the company; "heat" ratings are directional readings of funding density, not exact market shares. Not investment advice.<br><br>
+  Study prepared 23 June 2026 via live web search; section 6 and the related rows in sections 7 and 9 revised 22 August 2026 after a fresh scan of the agent-payments space (sources for that revision: agenticplug protocol tracker · Chargebacks911 via Finopotamus · Justt · Chargeflow · Nevermined · the ACP specification repository · Futurum). Market sizes are analyst estimates and vary by method; revenue (ARR) figures are third-party estimates (Sacra, AgentMarketCap, New Market Pitch) unless confirmed by the company; "heat" ratings are directional readings of funding density, not exact market shares. Not investment advice.<br><br>
   <strong>Sources:</strong> AgentMarketCap · New Market Pitch · Tech-Insider · RAYSolute · FifthRow · Strata · Akeyless · 0G · Maxim/OWASP · Braintrust · Arize · Mem0 · TechCrunch · SiliconANGLE · CNBC · The Next Web · Sacra · CMSWire · Fierce Healthcare · STAT News · Software Strategies Blog · Help Net Security · Google Cloud · AWS · Coinbase · Gartner · Deloitte · IBM · Intelligent CIO · Agentic AI Institute · Grand View Research (all accessed via live search, June 2026).
 </footer>
 
