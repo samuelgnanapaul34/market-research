@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>How a retailer works</title>
+<meta name="description" content="A large, detailed process map of how a retailer that imports goods works, from planning and buying through suppliers, shipping, customs, warehouse and payment to the shelf, website, customer order, delivery and returns. Scroll and zoom the swimlane diagram, tap a box for details, and read each step in plain words below. Also a retail value chain or supply chain flowchart.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:only light;--bg:light-dark(#fff,#14161c);--ink:light-dark(#15171c,#f3f1ea);--mute:light-dark(#555a66,#b3b5bd);--sun:light-dark(#ffd12e,#ffd12e);--line:light-dark(#d9dbe0,#383c47);--lane:light-dark(#f5f5f2,#1b1e26);--box:light-dark(#fff,#262a35);--blue:light-dark(#1747c9,#8eb0ff);--red:light-dark(#d3202c,#ff7d80);--h1:light-dark(#dcdcd6,#3a3f4b);--h2:light-dark(#c9c9c2,#4a505e);--s3:light-dark(#d3f0db,#1d4430);--s2:light-dark(#ffe9a3,#54440f);--s1:light-dark(#dcdfff,#34386b);--c2:light-dark(#ffb184,#853b16);--c1:light-dark(#ffe6d6,#46291b);--p3:light-dark(#f7b9cf,#6e2145);--p2:light-dark(#fde6ee,#41202f)}
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+header{background:var(--sun);color:#15171c;padding-bottom:26px!important}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px;font-weight:700}
+h2{font-size:clamp(25px,3vw,34px);line-height:1.12;margin:0 0 10px;font-weight:700}h3{font-size:21px;margin:34px 0 8px}
+p{max-width:68ch;margin:0 0 12px}a{color:var(--blue)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:12px max(4vw,16px)}
+button{font:500 14px Lexend,system-ui,sans-serif;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{background:var(--lane)}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#wrap{overflow:auto;border-block:2px solid var(--ink);max-height:82vh;background:var(--bg)}svg{display:block}svg g.n{cursor:pointer}
+#panel{background:var(--lane);border-bottom:2px solid var(--ink)}#panel h3{margin:0 0 6px}#panel,.step{font-size:15.5px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:10px 26px;margin:8px 0 0}dt{font-weight:600;font-size:14px}dd{margin:0;color:var(--mute)}
+.step{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:6px 28px}.step b{font-size:17px;line-height:1.25;display:block}.step span{color:var(--mute);font-size:14px}
+.ai{color:var(--red)!important;font-weight:600;display:block}
+.bar strong{align-self:center;font-size:15px;margin-right:4px}.key{padding-bottom:0;font-size:14px}.key span{background:var(--c);border:1.5px solid var(--ink);border-radius:8px;padding:6px 12px}mark{color:var(--ink);padding:1px 6px;border-radius:4px}.grp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:20px}.grp div{background:var(--c);padding:18px 20px;border-radius:8px}.grp h3{margin:0 0 6px}.grp p{font-size:15px;margin:0 0 8px}table{border-collapse:collapse;width:100%;font-size:15.5px}th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-top:1px solid var(--line)}th{font-weight:600}td:last-child{font-weight:500}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0 28px}.docs div{border-top:3px solid var(--ink);padding:12px 0 20px}.docs strong{display:block;font-size:18px}.docs em{font-style:normal;color:var(--mute);display:block;font-size:15px}.docs .bad{border-color:var(--red)}
+.yr{display:grid;grid-template-columns:210px minmax(0,1fr);border-top:1px solid var(--line);padding:12px 0;gap:16px}.yr b{font-weight:600}
+.sun{background:var(--sun);color:#15171c}.sun a{color:#0b2f94}.sun li{margin-bottom:8px}ul{padding-left:20px;max-width:76ch}
+@media(max-width:640px){.step{grid-template-columns:minmax(0,1fr)}.yr{grid-template-columns:86px minmax(0,1fr)}}
+.bar[hidden],.key span[hidden]{display:none}#stage{border-block:2px solid var(--ink)}#stage #wrap{border:0;height:82vh}
+#panel{position:fixed;z-index:5;width:clamp(340px,39vw,440px);max-height:min(700px,calc(100vh - 24px));overflow:auto;background:var(--bg);border:2px solid var(--ink);border-radius:10px;padding:18px 20px 20px;box-shadow:0 8px 28px rgb(0 0 0/.28);overscroll-behavior:contain}#panel[hidden]{display:none}#panel h3{padding-right:74px;line-height:1.25}#px{position:absolute;top:10px;right:10px;padding:0 12px;min-height:40px}#pin details{margin-top:16px;border-bottom:0}#pin summary{font-size:16px;font-weight:600;padding:12px 0 6px}
+#pin h5{margin:12px 0 4px;font-size:14px;color:var(--mute);font-weight:600}.pl{list-style:none;padding:0;margin:0}.pl li{padding:7px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}.pl small{color:var(--mute);font-size:13px}#view{padding-bottom:0}.pt td:first-child{font-weight:600;min-width:120px}.pt td:last-child{font-weight:400}.step a{font-weight:600;font-size:17px;display:block}#pin h4{margin:16px 0 2px;font-size:15px}#pin p{margin:0}#pin .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;font-size:14px;font-weight:600}#pin .tags span{padding:3px 9px;border-radius:5px;border:1.5px solid var(--ink)}#pin .aib{border:2.5px solid var(--red);border-radius:8px;padding:2px 14px 14px;margin-top:18px;background:var(--bg)}.n.sel>rect:first-of-type{stroke-width:5}
+@media(max-width:640px){#panel{left:0!important;right:0;top:auto!important;bottom:0;width:auto;max-height:62vh;border-radius:14px 14px 0 0;border-width:2px 0 0}#stage #wrap{height:70vh}}details{border-top:1.5px solid var(--ink)}details:last-child{border-bottom:1.5px solid var(--ink)}summary{cursor:pointer;padding:15px 4px;font-size:19px;min-height:44px}summary b{font-weight:600}summary span{color:var(--mute);font-size:15px;margin-left:8px}summary:hover{background:var(--lane)}html{scroll-padding-top:14px}nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px}nav a{color:inherit;font-weight:500;padding:8px 0}
+#ov{list-style:none;padding:0;margin:18px 0 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}#ov a{display:block;height:100%;padding:16px 18px;border:1.5px solid var(--ink);border-radius:8px;color:var(--ink);text-decoration:none}#ov a:hover{background:var(--lane)}#ov b{display:block;font-size:18px;font-weight:600;margin-bottom:4px}#ov span{display:block;font-size:15px}#ov small{display:block;margin-top:8px;font-size:14px;color:var(--mute)}
+.lead{margin:4px 4px 16px;color:var(--mute)}.step .bad{margin:8px 0 0;max-width:none}.step details.more{border:0;margin-top:4px}.step details.more summary{font-size:15px;font-weight:500;padding:10px 0;min-height:44px;color:var(--blue)}.fold{padding:4px 4px 24px;overflow-x:auto}.ref+.ref{border-top:0}.in>.ref:first-of-type{margin-top:26px}
+#panel .at{color:var(--mute);font-size:14px;margin:0 80px 4px 0}.nx{position:sticky;bottom:-20px;display:flex;gap:8px;background:var(--bg);padding:12px 0 20px;margin:12px 0 -20px;border-top:1px solid var(--line)}.nx button:last-child{flex:1}button:disabled{opacity:.4;cursor:default}
+#pin .nw{border:2.5px solid var(--blue);border-radius:8px;padding:2px 14px 14px;margin-top:16px}.rd{display:inline-block!important;font-size:14px!important;font-weight:600;color:var(--blue)!important;margin-top:6px!important}.step em{font-style:normal;color:var(--mute)}#ten p{margin:0 0 8px;max-width:none}#ten .step a{display:inline;font-size:inherit;font-weight:inherit}.facts3 h3{font-size:18px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style></head><body>
+<header class="band"><div class="in"><h1>How a retailer works, from order to shelf and back</h1>
+<p>A retailer decides what to buy, orders it from a supplier, ships it in and sells it. Those sales decide what to order next. This page follows that journey in 49 numbered steps.</p>
+<nav aria-label="On this page"><a href="#overview">1. The journey</a><a href="#map">2. The map</a><a href="#read">3. Every step</a><a href="#paper">4. One order, start to finish</a><a href="#work">5. Rules or judgement</a><a href="#ideas">6. Pain and AI ideas</a><a href="#play">7. Products at each step</a><a href="#ref">8. Look things up</a></nav></div></header>
+<section class="band" id="overview"><div class="in"><h2>1. The journey in seven stages</h2>
+<p>Start here. Choose a stage to read its steps.</p><ol id="ov"></ol><p>Everything here is one of two questions. The first half asks <strong>“did we order the right products, and did we get what we ordered?”</strong> The second half asks <strong>“can we get them to the customer?”</strong> The ERP sits in the middle: it is the retailer’s main record of products, stock, orders and money. Most steps are recorded there, even where the map does not draw a line to it.</p>
+<p>There are two ways a new order to a supplier begins. <strong>Replenishment</strong> buys more of a product already on sale because stock is running low. <strong>Range buying</strong> brings in new products for the next season, often many months ahead.</p><p>This is the usual pattern for a larger retailer that sells in shops and online and buys from suppliers, some of them abroad. Details differ by company: fresh food moves faster, and goods bought locally skip the customs steps.</p></div></section>
+<section id="map" style="background:var(--lane)"><div class="band" style="padding-bottom:6px"><div class="in"><h2>2. The map</h2><p>Each row is one team. Follow the numbers from left to right. Tap a box to read it, then use Next to walk through the steps in order.</p></div></div>
+<div class="bar" id="view" role="group" aria-label="What the map shows"><strong>Show</strong><button id="v0">Just the steps</button><button id="v1">Rules or judgement</button><button id="v2">Where AI helps</button><button id="v4">Pain and AI ideas</button><button id="v3">Products at each step</button></div>
+<div class="bar key" id="key" role="group" aria-label="Colour legend"><strong>What the colours mean</strong><span class="kh" style="--c:var(--p3)"><b>High pain</b> costs money or sales often</span><span class="kh" style="--c:var(--p2)"><b>Some pain</b></span><span class="kh" style="--c:var(--box)"><b>Low pain</b> mostly runs smoothly</span><span class="kh" style="--c:var(--box);border:3px solid var(--blue)"><b>Blue border</b> one of our ten ideas</span><span class="kp" style="--c:var(--c2)"><b>Many</b> 4 or more AI tools on sale</span><span class="kp" style="--c:var(--c1)"><b>A few</b> 1 to 3 AI tools on sale</span><span class="kp" style="--c:var(--box)"><b>No AI tool</b> we found none, or only older products</span><span style="--c:var(--s3)"><b>SOP</b> same steps every time, by people or systems</span><span style="--c:var(--s2)"><b>Part SOP</b> rules first, then a person decides</span><span style="--c:var(--s1)"><b>Judgement</b> experience and negotiation</span><span style="--c:var(--box)"><b>No label</b> the customer’s own actions</span><span id="kai" style="--c:var(--box);border:3px solid var(--red)"><b>Red border</b> best places for an AI agent</span></div>
+<div class="bar" id="jump"><strong>Go to stage</strong></div>
+<div id="stage"><div id="wrap" tabindex="0" aria-label="Lifecycle map, scrolls sideways"></div><div id="panel" role="dialog" aria-labelledby="pt" tabindex="-1" hidden><button id="px" aria-label="Close">Close</button><div id="pin"></div></div></div>
+<div class="bar"><button id="zout">Zoom out</button><button id="zin">Zoom in</button><button id="fit">See whole map</button></div></section>
+<section class="band" id="read"><div class="in"><h2>3. Every step in plain words</h2>
+<p>Open a stage and read down. Steps are numbered in reading order, though some happen at the same time.</p><button id="all" style="margin:4px 0 14px">Open all</button><div id="steps"></div></div></section>
+<section class="band" id="paper" style="background:var(--lane)"><div class="in"><h2>4. One order, start to finish</h2>
+<p>A made-up example: 500 table lamps at £9.80 each. Every document should agree with the one before. Here, two of them don’t.</p><div class="docs" id="docs"></div>
+<p><strong>What should be paid:</strong> 460 received × £9.80 agreed = £4,508, not the £5,250 billed. If nobody notices, the retailer overpays £742. (VAT is left out to keep it simple.)</p></div></section>
+<section class="band" id="work"><div class="in"><h2>5. Which work follows rules, and which needs judgement</h2>
+<p>An SOP (standard operating procedure) is a set of steps that everyone in the job follows in the same way. It should be written down, though in practice some of it lives in people’s heads. This sorting shows how large retailers usually work. Each company draws the lines a little differently.</p><div class="grp" id="grp"></div>
+<details class="ref"><summary><b>Sample SOP: handling a supplier’s reply to an order</b></summary><div class="fold"><p>This is the “Handles changes” step. The limits are examples only; every retailer sets its own.</p>
+<table><tr><th>What the reply says</th><th>What to do</th><th>Who</th></tr>
+<tr><td>Everything matches the order</td><td>Mark the order as confirmed in the ERP</td><td>Agent or assistant</td></tr>
+<tr><td>No reply after 3 working days</td><td>Send a reminder. After 2 more days, tell the buyer</td><td>Agent or assistant</td></tr>
+<tr><td>Date moves by up to 5 days, no promotion affected</td><td>Accept, reply to the supplier, update the ERP and tell the warehouse</td><td>Agent or assistant</td></tr>
+<tr><td>Date moves by more, or a promotion is affected</td><td>Show the effect on stock and suggest options</td><td>Buyer decides</td></tr>
+<tr><td>Quantity is lower than ordered</td><td>Show how long stock will last, and draft a question about the rest</td><td>Buyer decides</td></tr>
+<tr><td>Price is higher than agreed</td><td>Stop. Show the agreed price and draft a reply</td><td>Buyer decides</td></tr>
+<tr><td>A different product is offered</td><td>Stop. Send the details to the buyer</td><td>Buyer decides</td></tr></table>
+<p style="margin-top:14px">If a reply changes more than one thing, follow the strictest row. Anything the table does not cover goes to the buyer. Once a case is settled, save the supplier’s message, note who decided and update the order.</p></div></details></div></section>
+<section class="band" id="ideas" style="background:var(--lane)"><div class="in"><h2>6. What hurts, and what else AI could do</h2>
+<p>AI is often used to do today’s job faster. It can also do jobs that many retailers skip, because they would take a person too long. Here are ten that a retailer may not know are possible. Several are already on sale in some form, so each one says what we found.</p>
+<div class="grp facts3"><div style="--c:var(--p3)"><h3>Empty and overfull shelves</h3><p>Having too little or too much stock costs retailers worldwide <a href="https://www.ihlservices.com/product/inventory-distortion/">about $1.7 trillion a year</a>, or 6.2% of sales, by one 2026 estimate.</p></div><div style="--c:var(--p3)"><h3>Nobody owns the whole problem</h3><p>BCG puts out-of-stock rates at <a href="https://www.bcg.com/publications/2026/agentic-ai-retail-on-shelf-availability">5% to 15%, depending on the product</a>. It says no single team owns the result from start to finish.</p></div><div style="--c:var(--p3)"><h3>Where the pain gathers</h3><p id="hurt"></p></div></div>
+<h3>Ten ideas, in the order of the journey</h3><div id="ten"></div>
+<details class="ref"><summary><b>How ready every other idea is</b></summary><div class="fold" id="rdy"></div></details>
+<p style="margin-top:20px">The pain ratings and choice of ideas are our own judgement, based on how these steps usually work. Check them with your own buying team before you act on them. In every idea, a person still makes the buying decision.</p></div></section>
+<section class="band" id="play"><div class="in"><h2>7. Products at each step</h2>
+<p>We searched for AI products and established systems at each step, in December 2026. The colours count AI tools on sale that we found, so read them as a guide and not a full list of the market.</p>
+<h3>Steps with the most AI tools</h3><p id="hot"></p>
+<details class="ref"><summary><b>Every product, by stage</b></summary><div class="fold"><p>Open a stage to see each product, what it does and who it serves. Most descriptions come from the companies themselves or the trade press. We read search extracts, not every full page, so check a product before relying on it. Names without a link are well-known systems added from general knowledge.</p><div id="prods"></div></div></details></div></section>
+<section class="band" id="ref" style="border-top:1px solid var(--line)"><div class="in"><h2>8. Look things up</h2>
+<details class="ref"><summary><b>Words you will hear</b></summary><div class="fold"><dl id="gl"></dl></div></details><details class="ref"><summary><b>The same journey across a year</b></summary><div class="fold"><p>An example for a retailer whose busiest time is Christmas. Fashion, garden and food retailers have different peaks.</p><div id="year"></div></div></details></div></section>
+<script>
+{
+const L=['Buying team','Stock planning','ERP (main system)','Supplier and factory','Shipping and customs','Warehouse and delivery','Finance','Stores','Website and app','Customer'];
+const P=[['Plan and choose',1,3],['Order',4,6],['Bring it in',7,9],['Pay and stock the shelf',10,12],['Sell',13,15],['Hand over',16,17],['Returns',18,21]];
+const N=[
+['a1',9,13,'Looks for a product','','Search, advert or shop visit','A customer wants something. They search online, open the app, see an advert or walk into a shop.','Customer','Searches, visits, wish lists','The product is not found, or the shop is out of stock.'],
+['a2',8,13,'Shows the product','search, live stock','Price, photos, stock by shop','The site shows the price, photos, description, reviews, delivery options and which shops have it.','Online team','Product details, price, stock figure','The stock figure is old, so the site promises something that is not there.'],
+['a3',7,13,'Shelf display','stocked shelf','On shelf with price ticket','The product sits on the shelf with the right price ticket. Staff help and check the stockroom.','Store staff','Price ticket, shelf position','Empty shelf, although the product is in the stockroom.'],
+['b1',9,14,'Chooses how to buy','decision','Delivery, collection or till','Three routes: home delivery, click and collect, or buying in the shop.','Customer','Chosen route, delivery address or shop','Delivery is too slow or too expensive, so they leave.'],
+['b2',8,14,'Checkout','basket','Address, payment, fraud check','The site confirms price and offers, takes the address, runs card and fraud checks and gives an order number.','Online team, payment provider','Web order, payment approval','Payment fails, or the last one sells while they pay.'],
+['b3',7,14,'Till sale','product','Scan, pay, receipt','Staff scan the barcode. The till looks up the price, applies offers, takes payment and prints a receipt.','Store staff','Till transaction','The barcode is unknown or the price is wrong.'],
+['c1',2,15,'Records the sale','web order, till sale','Reserves or reduces stock','A web order reserves stock so nobody else can buy it. A till sale reduces that shop’s stock. The ERP, or an order system beside it, decides which shop or warehouse sends the order.','Runs automatically, watched by IT','Sales order, stock reservation','Stock on record differs from stock on the shelf.'],
+['c2',6,15,'Takes payment','payment','Card, cash, gift card, VAT','Money from cards, cash and gift cards is matched with sales. For web orders, the card is often charged only when the item is sent. VAT is recorded.','Finance','Payment and VAT records','Bank total and sales total do not match.'],
+['d1',8,16,'Sends updates','order status','Email, text, tracking','The customer is told: order received, ready to collect, or on its way.','Online team, customer service','Order status messages','“Ready” is sent before the item is actually found.'],
+['d2',7,16,'Shop picks the order','collect order','Find, label, put aside','Staff get a task on a handheld, find the item, label it and keep it at the collection desk.','Store staff','Picking task, collection label','The item cannot be found, so the order is cancelled.'],
+['d3',5,16,'Warehouse packs','delivery order','Pick, pack, hand to courier','The warehouse system sends a picker to the right place. The item is packed, labelled and given to a courier.','Warehouse team, courier','Pick list, parcel label','Wrong item, damaged box or missed courier.'],
+['e1',9,17,'Gets the product','parcel, collection, till','At home or in the shop','The customer receives the parcel, shows the order number at the collection desk, or walks out with it after paying at the till.','Customer, courier','Proof of delivery or collection','Late, lost or broken.'],
+['f1',9,18,'Brings it back','unhappy','Unwanted, wrong or faulty','Some products come back because they are unwanted, wrong, damaged or faulty.','Customer','Receipt, reason for return','No receipt, or the reason is not clear.'],
+['f2',7,18,'Checks the return','returned item','Condition and reason','Staff check the receipt and item, choose a reason and decide on a refund, exchange or repair. In the UK, online buyers can usually cancel within 14 days of delivery. Shops need not accept a simple change of mind, but faulty goods are covered by law. Online returns may go straight to the warehouse.','Store staff','Return record with reason code','The wrong reason is chosen, so a fault is never traced.'],
+['g1',5,19,'Sorts returned goods','accepted return','Resell, scrap or claim','Good items go back into stock, sometimes straight onto the shop shelf. Others are sold cheaply, scrapped, or held for a claim against the supplier.','Warehouse team','Condition, new stock status','Faulty items pile up and nobody claims.'],
+['g2',6,19,'Refunds the customer','approved return','Money or gift card','The money goes back and the sale and VAT are reversed.','Finance, store staff','Refund, VAT correction','Slow refunds bring complaints.'],
+['h1',2,20,'Stock record updated','sales, returns','What is left, and where','Every sale, return, transfer and count changes the stock figure for each shop and warehouse. It is shown here once, but it happens after every movement. This is the starting signal for buying more.','Runs automatically','Stock by item and place','One wrong figure leads to a wrong order later.'],
+['h2',0,20,'Claims from supplier','faulty goods','Credit for faulty goods','The buying team, or a returns team, gathers proof and asks the supplier for a credit or replacement under the agreed terms.','Buying team or returns team','Claim, photos, supplier terms','Claims are missed because it takes too long to gather proof.','Match faults to supplier terms, prepare the claim and chase it.'],
+['i1',1,1,'Forecasts demand','past sales, stock','Season, trends, promotions','Planners estimate sales per product, shop and week, using past sales, season, promotions, weather and trends.','Stock planning team','Forecast by item and week','A surprise hit sells out, or a flop fills the warehouse.'],
+['i2',0,1,'Plans the season','past sales','What sold, what is next','Buyers review what sold, decide how much space each type of product gets and plan the next season.','Buyers, merchandisers','Season plan, sales by category','Planning on last year’s trends.'],
+['i3',6,1,'Sets the buying budget','sales plan','Limit on spending','Finance and buying agree how much can be spent on stock each month. What is still free to spend, after stock already on order, is called “open to buy”.','Finance, head of buying','Monthly buying budget','Money is tied up in slow stock when a hit appears.'],
+['i4',3,21,'Answers the claim','claim','Credit or replacement','The supplier accepts, rejects or questions the claim. If it accepts, it gives a credit or sends replacements. A credit is usually taken off a later payment to that supplier.','Supplier account manager','Credit note or replacement','No reply, and the claim is forgotten.'],
+['j1',1,2,'Works out what to order','forecast','Stock, lead time, pack size','For products already on sale: expected sales until the next delivery, plus a safety amount, minus stock and orders on the way. Then round to full cartons.','Stock planning team, ERP','Order proposal','An old delivery time means the order goes out too late.'],
+['j2',0,2,'Chooses the products','plan, budget','Fairs, samples, meetings','For new products: visit trade fairs, see samples, compare suppliers and pick the range.','Buyers','Shortlist, target price','Too many similar products, or a must-have is missed.'],
+['j3',3,2,'Shows and quotes','product request','Catalogue, sample, cost','Brands and factories show products, send samples and quote cost, minimum quantity and dates.','Supplier sales team','Line sheet, quote','Details arrive in a different layout from each supplier.'],
+['k1',0,3,'Agrees the terms','chosen range, quote','Cost, dates, returns, rebates','The buyer negotiates cost, minimum order, delivery dates, payment time, returns rules and marketing money.','Buyer, supplier','Supplier agreement, price list','Terms stay in emails and are never used.'],
+['k2',2,3,'Creates the item','agreed details','Item number, barcode, price','Each product gets an item number with barcode, size, cost, selling price, tax code and supplier. Nothing can be ordered or sold without it.','Buying assistants, data team','Item master record','Typing errors, and a product that launches late.','Read supplier sheets and prepare item records for approval.'],
+['k3',8,3,'Prepares the web page','item details','Photos, text, filters','The online team adds photos, video, description, filters and safety warnings.','Online content team','Web product page','Stock arrives, but the page is not live.'],
+['k4',3,3,'Sends its documents','setup request','Safety tests, bank, insurance','New suppliers give company and bank details. Many products also need safety papers and correct markings.','Supplier, compliance team','Safety certificates, supplier record','A missing or expired certificate blocks the sale.','Collect documents, check dates and chase what is missing.'],
+['l1',0,4,'Approves the order','proposal, terms, checks','Quantity, price, budget','The buyer checks quantity, price, delivery date and budget. Large orders need a manager, while routine top-up orders may go through automatically.','Buyer, buying manager','Approval','Approval waits in an inbox.'],
+['l2',2,4,'Creates purchase order','approval, item','PO sent by EDI or email','The ERP creates the purchase order (PO) and sends it by direct computer link (EDI), supplier website or emailed PDF.','ERP, buying assistant','Purchase order','It goes to an old email address and nobody knows.'],
+['m1',3,5,'Confirms or changes','PO','Quantity, price, date','The supplier agrees, or replies with a different quantity, price or date.','Supplier customer service','Order confirmation','No reply at all, or a change hidden in a PDF.'],
+['m2',4,5,'Quotes and books freight','shipping request','Rates, ship, container','For imports, a freight forwarder (a travel agent for goods) books space on a ship. Prices are often agreed for the season. The booking itself is usually made when the goods are nearly ready, often by the supplier with the retailer’s forwarder. If the supplier’s price includes shipping, the supplier arranges it all.','Freight forwarder','Freight quote, booking','No space at peak, or prices jump.'],
+['n1',0,6,'Handles changes','changed confirmation','Accept, push back, replace','Someone compares the reply with the PO, decides what to accept, chases silence and updates the ERP.','Buying assistants, buyer','Updated PO, email trail','Buried in email; the change is noticed when the shelf is empty.','Read every reply, compare it with the PO, draft the chase, and ask a person to decide on anything outside the set limits.'],
+['n2',3,6,'Makes and packs','agreed order','Production, tests, cartons','Once quantity, price and date are agreed, the factory buys materials, makes the goods, tests samples and packs labelled cartons. Big brands may send from stock.','Factory, quality inspector','Inspection report, packing list','Production runs late or fails a quality check.'],
+['o1',3,7,'Sends the paperwork','finished goods','Shipping notice and invoice','The supplier sends an advance shipping notice (what is coming, in which cartons), a packing list and an invoice. The forwarder and customs broker need these papers too.','Supplier shipping team','Shipping notice, packing list, invoice','The notice is late or does not match the cartons.'],
+['o2',4,7,'Ships the goods','cartons, booking','Truck, port, ship','Imported goods go by truck to a port, into a container and across the sea. From Asia this takes weeks. Urgent goods may fly. Local suppliers simply send a truck and skip customs.','Forwarder, shipping line','Bill of lading, tracking','A missed ship, port delay or changed route.'],
+['p1',2,8,'Updates expected date','notice, changes, tracking','What arrives, and when','The ERP is updated with quantities and arrival date, and again if the ship is late, so shops, planners and the website know.','ERP, buying assistants','Expected delivery','Dates are not updated, so promotions are planned on stock that is late.'],
+['p2',4,8,'Clears customs','goods, papers','Declaration, duty, VAT','A customs broker files the import declaration. The retailer, as importer, normally pays any duty and import VAT. Papers are checked and goods may be inspected.','Customs broker or forwarder','Import declaration','A wrong code or missing paper holds the container.'],
+['q1',5,9,'Receives and counts','container, expected list','Unload, count, put away','The warehouse books a delivery slot, unloads, scans and counts, checks damage and puts goods away.','Warehouse team','Goods receipt','460 arrive, not 500, or the wrong colour.'],
+['r1',2,10,'Stock goes up','goods receipt','Shares stock to shops, web','Counted goods become available. A plan divides them between shops and online orders.','ERP, stock planning team','Available stock, store allocation','Stock goes to shops that do not need it.'],
+['r2',0,10,'Chases what is wrong','shortage','Short, damaged, overpriced','The team finds the PO, notice and count, then asks the supplier for the missing goods or a credit.','Buying assistants','Shortage claim, credit request','It takes so long that small losses are ignored.','Gather the proof, write to the supplier and track the credit.'],
+['r3',6,10,'Checks three papers','PO, count, invoice','Order = received = billed?','Finance compares the order, the goods received and the invoice. If all three agree, within small allowed differences, the bill can be paid.','Accounts payable','Three-way match','Mismatches wait for the buying team, or are simply paid.','Explain each mismatch and show the proof.'],
+['s1',8,11,'Shows “in stock”','new stock, web page','Page live, alerts sent','The website stock figure rises, the page goes live and waiting customers get an alert.','Online team','Online stock figure','A slow update loses sales.'],
+['s2',5,11,'Sends to shops','store order','Pick by shop, load truck','The warehouse picks what each shop needs, loads the truck and sends it. Some suppliers deliver straight to shops, or straight to the customer for large items.','Warehouse, drivers','Transfer order, delivery note','A cage goes to the wrong shop.'],
+['s3',6,11,'Pays the supplier','approved invoice','On the agreed date','The supplier is paid when due, minus agreed credits. Rebates may be taken off or paid separately. Some overseas suppliers want a deposit, or payment against the shipping papers, before the goods arrive. Then any shortage has to be claimed back afterwards.','Finance','Payment, remittance note','Credits are forgotten, or a discount is missed.'],
+['t1',7,12,'Fills the shelf','store delivery','Receive, ticket, display','The shop receives the delivery, prints price tickets and fills the shelf.','Store staff','Store receipt, price ticket','Stock sits in the back room.'],
+['z1',1,21,'Feeds the next plan','sales, stock, returns','The loop starts again','What sold, what came back and what is left go into the next forecast and season plan. This takes you back to the first step on the map.','Stock planning team, buyers','Sales history, stock by item and place','Returns and missed sales are left out, so the same mistake is ordered again.'],
+['u1',0,15,'Reviews sales and prices','sales results','Promote, reorder, mark down','During the season the buying team watches what sells. It promotes or reorders fast sellers and cuts the price of slow ones to clear them.','Buyers, merchandisers','Price change, promotion, markdown','Prices are cut too late, so stock is left over at the end of the season.']
+];
+const E='a1a2 a1b1 b1b2 a2b2 a3b3 b2c1 b3c1 b2c2 c1d1 c1d2 c1d3 d2e1 d3e1 e1f1 f1f2 f2g1 f2g2 c1h1 g1h1 g1h2 h2i4 h1z1 i2j2 i3j2 i2j3 i1j1 j2k1 j3k1 j3k4 k1k2 k2k3 k1l1 j1l1 l1l2 l2m1 l2m2 m1n1 m1n2 n2o1 n2o2 m2o2 o1p1 o2p2 p2q1 q1r1 q1r2 q1r3 o1r3 r1s1 r1s2 r3s3 s2t1 t1a3 s1a2 l2r3 p1q1 n1n2 b3c2 b1b3 a1a3 d2d1 d3d1 b3e1 i2i3 o1p2 c1u1 u1z1 o2p1 n1p1 r2r3 k4l1 k2l2 k3s1'.split(' ').map(s=>[s.slice(0,2),s.slice(2)]);
+const SOP={
+a2:[3,'Show live price, stock and delivery options from the main system.','A price or stock figure looks wrong.'],
+a3:[3,'Follow the shelf plan, check the ticket, refill gaps from the stockroom.','The product does not fit the plan, or stock cannot be found.'],
+b2:[3,'Check price, stock, address and card, then confirm the order.','The fraud check marks the order as suspicious.'],
+b3:[3,'Scan, apply offers, take payment, give a receipt.','A price is disputed or a discount needs approval.'],
+c1:[3,'Reserve or reduce stock, then choose the sending place by set rules.','No location has enough stock.'],
+c2:[3,'Match takings to sales every day and record VAT.','The totals do not match.'],
+u1:[1,'Pull the weekly sales report.','Almost everything: what to promote, what to cut in price, and by how much.'],
+d1:[3,'Send a set message at each change of order status.','The order is late or something went wrong.'],
+d2:[3,'Find, scan, label, put in the collection area, mark as ready.','The item cannot be found.'],
+d3:[3,'Pick, scan, pack, label, hand to courier.','The item is damaged or missing.'],
+f2:[2,'Check receipt, date and condition against the returns policy. Pick a reason code.','The condition is unclear, or the customer has no receipt.'],
+g1:[2,'Sort by condition into resell, discount, scrap or claim.','It is not clear whether an item is good enough to sell.'],
+g2:[3,'Refund, usually to the original payment method, and reverse the VAT.','The refund is above the staff limit.'],
+h1:[3,'Update the stock figure after every movement and count.','A count is far from the figure on record.'],
+h2:[2,'Collect proof, check the supplier terms, fill in the claim, chase for a reply.','The supplier disputes it, or a deal is offered.'],
+i1:[2,'Run the forecast from past sales, season and promotions.','A trend, launch or event the past data cannot show.'],
+i2:[1,'Prepare last season’s results in a standard report.','Almost everything: which types of product to grow, cut or try.'],
+i3:[1,'Fill in the budget template by month and category.','How much money to risk, and where.'],
+i4:[2,'Check the claim against the agreed terms and reply.','The supplier disputes the fault or the amount.'],
+j1:[2,'Expected sales plus safety stock, minus stock and open orders, rounded to full cartons.','The suggested quantity looks wrong, or an event is coming.'],
+j2:[1,'Compare samples and quotes on a standard sheet.','Almost everything: which products customers will want.'],
+j3:[2,'Fill in the retailer’s product and price sheet.','What price and minimum quantity to offer.'],
+k1:[1,'Use the standard terms and contract template.','What to give and what to ask for in the negotiation.'],
+k2:[3,'Fill in every required field, check the barcode, get approval, release.','Details are missing or contradict each other.'],
+k3:[3,'Add photos, text, filters and warnings from a checklist.','Product claims or warnings need a specialist check.'],
+k4:[3,'Collect each document on the list, check dates, chase what is missing.','A certificate does not match the product.'],
+l1:[2,'Check quantity, price, date and budget. Pass it if it is inside the set limits.','The order is over the limit or outside the plan.'],
+l2:[3,'Create the order from approved details, send it, check that it was received.','The order is rejected by the system.'],
+m1:[2,'Check stock and capacity, then confirm quantity, price and date.','The supplier cannot meet the order as written.'],
+m2:[3,'Send shipment details, use the agreed rate, book space, record the booking.','There is no space, or the price is above the agreed rate.'],
+n1:[2,'Compare the reply with the order line by line, chase silence, update the system.','A change is bigger than the set limits. See the sample procedure below.'],
+n2:[3,'Make to the approved sample, test, inspect, pack and label.','A batch fails inspection.'],
+o1:[3,'Create the shipping notice, packing list and invoice from what was packed.','What was packed differs from the order.'],
+o2:[3,'Load, seal, sail, report progress.','The ship is missed or delayed.'],
+p1:[3,'Update quantity and date each time news arrives, and tell the teams affected.','The delay hits a promotion or a launch.'],
+p2:[3,'Check papers, use the right product code, file the declaration, pay what is due.','The code is unclear, or customs asks a question.'],
+q1:[3,'Book a slot, unload, scan, count, check damage, record, put away.','The count or the product does not match the order.'],
+r1:[2,'Share stock between shops and online by set rules.','Stock is short and someone must choose who gets it.'],
+r2:[2,'Find the order, notice and count. Write to the supplier. Track the credit.','The supplier disagrees, or the amount is large.'],
+r3:[3,'Compare order, count and invoice. Pass it if the difference is within the limit.','The difference is over the limit. It goes to the buying team.'],
+s1:[3,'Update online stock, switch the page on, send alerts.','Stock is too low to promise online.'],
+s2:[3,'Pick by shop, check, load, send with a delivery note.','A shop’s order cannot be filled.'],
+s3:[3,'Pay approved invoices on the due date, minus agreed credits.','Bank details have changed, or a payment is on hold.'],
+t1:[3,'Check the delivery, print tickets, fill the shelf, store the rest.','The delivery does not match the note.'],
+z1:[3,'Send sales, stock and returns data to planning on a fixed date.','The data is missing or looks wrong.']
+};
+const WHY={
+a2:['The same information is shown for every product, straight from the system.','s'],
+a3:['Every shelf follows a plan that says what goes where.','h'],
+b2:['Every order goes through the same checks in the same order.','s'],
+b3:['Every sale is scan, pay, receipt.','s'],
+c1:['The system applies the same stock rules to every sale.','s'],
+c2:['Takings must match sales, and VAT follows tax rules.','s'],
+u1:['Two good buyers can look at the same sales and choose differently. The answer depends on experience, season and how much risk to take.','j'],
+d1:['Each order status triggers the same message.','s'],
+d2:['Every collection order is found, labelled and stored in the same way.','h'],
+d3:['Every parcel is picked, scanned and packed in the same way.','h'],
+f2:['The returns policy decides most cases. The condition of the item often needs a person to look at it.','h'],
+g1:['The groups are fixed, but someone has to judge the condition of each item.','h'],
+g2:['Once a return is approved, the refund follows fixed steps.','s'],
+h1:['Every movement changes the stock figure by a fixed rule.','s'],
+h2:['Collecting proof and checking terms is the same each time. Agreeing the amount with the supplier is not.'],
+i1:['Software calculates the forecast in the same way each time. Planners change it for things past sales cannot show.','s'],
+i2:['There is no rule that tells you what customers will want next year.','j'],
+i3:['No formula says how much risk is right. It depends on cash, confidence and what the business wants to grow.','j'],
+i4:['The supplier checks the claim against agreed terms, but may dispute it or offer a deal.','o'],
+j1:['The calculation is fixed. The planner corrects it when something unusual is coming.','s'],
+j2:['Choosing products depends on taste, experience and knowing the customer.','j'],
+j3:['The form is standard. The price the supplier offers is its own decision.','o'],
+k1:['Every negotiation is different, and both sides give and take.','j'],
+k2:['Every product needs the same fields filled in and the same checks.'],
+k3:['Every page needs the same parts: photos, text, filters and warnings.','s'],
+k4:['Every new supplier must give the same list of documents.'],
+l1:['Limits decide small orders. Large or unusual ones need a manager.','s'],
+l2:['Once approved, every order is created and sent in the same way.','s'],
+m1:['The supplier checks stock and capacity by routine, then decides what it can promise.','o'],
+m2:['Rates are usually agreed already, so each booking follows the same steps.','o'],
+n1:['Comparing the reply with the order is the same each time. Small date changes can follow a set limit, but a long delay or a higher price is a business decision.'],
+n2:['The factory works to an approved sample and a fixed test plan.','o'],
+o1:['Every shipment needs the same set of papers.','o'],
+o2:['Loading and sailing follow fixed transport rules.','o'],
+p1:['Each new date or quantity is entered in the same way.','s'],
+p2:['Customs law sets the steps and the papers.','o'],
+q1:['Every delivery is booked, unloaded, counted and recorded in the same way.','h'],
+r1:['Rules share the stock. When there is not enough, someone must choose who goes without.','s'],
+r2:['Finding the papers and writing to the supplier is routine. Settling a disagreement is not.'],
+r3:['The rule is simple: order, count and invoice must agree within a set limit.'],
+s1:['When stock arrives, the page and alerts switch on by rule.','s'],
+s2:['Every shop order is picked, checked and loaded in the same way.','h'],
+s3:['Approved bills are paid on the agreed date.','s'],
+t1:['Every delivery is checked, ticketed and put on the shelf in the same way.','h'],
+z1:['The same figures go to the planners on a fixed schedule.','s']
+};
+const NOAI={s:'The information is already clean and in a system, so ordinary software can do most of this without an AI agent.',h:'This is mostly hands-on work with real products. Scanners and handhelds help more than an AI agent that reads and writes.',j:'This is a business choice. AI can prepare figures, but a person should decide and answer for the result.',o:'This work belongs mainly to another company, so the retailer’s own agent would not do it.'};
+const NOX={
+k3:'AI can help here: it can draft and translate product text, and many web tools already include it. It has no tag because the tags mark work with suppliers and their paperwork.',
+i1:'Forecasting software often has AI built in already. This is number work for a planning tool, not reading and writing work for an agent.',
+j1:'Planning software already does this sum. A separate AI agent would add little.',
+p1:'Dates from a direct link or tracking feed can update by themselves. Dates that arrive by email belong to the agent in “Handles changes”.',
+p2:'Reading shipping papers is a good use of AI, but customs brokers and forwarders do this work and have their own tools for it.',
+m2:'Quoting and booking is a good use of AI, but it is the forwarder’s work, and forwarders have their own tools for it.',
+l1:'Limits in the system can pass the simple orders. The rest need a manager’s decision.',
+r1:'Stock-sharing software follows the rules. When stock is short, a person makes the choice.',
+d1:'Set messages need no AI. Answering customers’ own questions is different: AI chat tools can help there.'
+};
+const AIW={
+n1:['Suppliers reply by email, PDF or spreadsheet, each in its own words. Someone has to read every reply and spot the one line that changed. Ordinary software needs a fixed layout; AI can read them all.','Accepting a new price, a smaller quantity, or a date change bigger than the limit the retailer has set.','Strong. It happens every day, the information is messy, and a missed change ends in an empty shelf.'],
+r2:['The proof is spread over the order, the shipping notice, the warehouse count and emails. Pulling it together takes so long that small losses are often dropped.','Settling a dispute and agreeing the final amount.','Strong. The money can be counted.'],
+r3:['Software already spots a mismatch. It does not explain it. Someone still has to find out whether the count, the price or the invoice is wrong.','Approving a payment that is over the limit.','Good, for the mismatches only. Matching clean invoices does not need AI.'],
+h2:['Return reasons, photos and supplier terms sit in different places and are often free text. AI can read them, group the same fault together and draft the claim.','Agreeing the credit, and protecting the supplier relationship.','Good, once return records are complete enough.'],
+k2:['Each supplier sends product details in a different layout. One writes “Barcode”, another “EAN”, another “GTIN”. AI can read them all and fill in one form.','Approving the record before it is saved.','Medium. Supplier portals and product data tools already do part of this.'],
+k4:['Certificates arrive as scans and PDFs in many formats. AI can read the product, the dates and the test name, and chase what is missing.','Deciding whether a certificate is acceptable. This is a safety and legal matter.','Medium. The work comes in bursts when new suppliers join.']
+};
+const Q='i2 i1 i3 j2 j3 j1 k1 k2 k4 k3 l1 l2 m1 m2 n1 n2 o1 o2 p1 p2 q1 r1 r2 r3 s3 s2 s1 t1 a1 a2 a3 b1 b2 b3 c1 c2 u1 d2 d3 d1 e1 f1 f2 g2 g1 h1 h2 i4 z1'.split(' '),no=id=>Q.indexOf(id)+1;
+const OV=['Decide what to sell, set a budget, agree prices with suppliers and set up each product.','Approve and send the order. The supplier confirms it or asks for changes.','The goods are shipped, clear customs and are counted into the warehouse.','Fix any mistakes, pay the supplier and fill the shops and website.','Customers buy in a shop or online, and the sale is recorded.','The customer takes the product home, collects it or has it delivered.','Unwanted or faulty items come back. The results feed the next plan.'];
+const PA={
+i2:[2,'Buyers spend weeks pulling reports together, then plan from what sold and not from what customers wanted but could not get.','Finds hidden demand','Read site searches that found nothing, reviews and shop staff notes, then list what customers asked for and you did not sell.','b'],
+i1:[3,'Too little stock loses sales. Too much ends in price cuts. New products have no history to learn from.','Forecasts from lookalikes','For a new product, find similar past products from their photos and descriptions, and use how those sold as a first guess.','a'],
+i3:[2,'The budget is set months ahead. When things change, reworking the spreadsheet takes days.','Answers “what if”','Ask in plain words, “What if the ships arrive three weeks late?”, and see the effect on spending and stock.','b'],
+j2:[2,'Choosing is a bet made months ahead. A wrong choice is only seen once the stock has been paid for.','Tests the range on simulated shoppers','Ask simulated shoppers which products they would buy, and why, before you place the order.','c'],
+j3:[2,'Every supplier sends a different spreadsheet or PDF. Comparing ten quotes fairly can take a day.','Compares any quote','Turn every quote, in any layout or language, into one fair comparison that includes freight and duty.','b'],
+j1:[3,'The system uses delivery times that someone typed in years ago, so orders go out too late.','Learns true delivery times','Learn how long each supplier really takes from past deliveries, and suggest corrections to the system.','a'],
+k1:[3,'Suppliers ask for price rises with reasons that are hard to check. Buyers are short of time and often accept.','Checks if a price rise is fair','Compare the supplier’s reasons with public prices for materials, energy and freight, and show which part of the rise is not explained.','a'],
+k2:[3,'Someone types dozens of details for each product. One wrong size or barcode causes trouble in every later step.','Spots errors a person would miss','Compare the photo, the spec sheet and similar products, and question odd details such as a lamp that weighs 40 kg.','b'],
+k4:[3,'Certificates sit in email folders. Nobody knows which have run out, or which products a new rule affects.','Links new rules to your products','When a law changes, list the products affected, the papers missing and the suppliers to ask.','a'],
+k3:[2,'Pages go live late or with thin details. Customers then ask questions, or buy the wrong thing and return it.','Fixes pages from real questions','Read customer questions and return reasons, then suggest the missing detail for each page.','b'],
+l1:[2,'Orders wait in an inbox. The approver sees numbers but not what might go wrong.','Argues the other side','Before approval, set out the best case against the order: slow sellers, late supplier, stock already on the way.','b'],
+l2:[1,'Mostly smooth. The pain is an order that never reaches the right person.','Little to add','Ordinary software does this well. A simple check that the order was opened helps more than AI.','n'],
+m1:[3,'Many suppliers reply late, by email or PDF, or not at all. Small factories may prefer a phone call in their own language.','Phones the supplier','Call the supplier in their own language, ask for the date and quantity, and write down the answer for a person to check.','c'],
+m2:[2,'Prices change quickly and space runs out at peak. Comparing offers by hand takes too long.','Combines small loads','Look across all open orders and suggest which can share a container or move to a cheaper week.','b'],
+n1:[3,'Changes are buried in email. By the time someone sees one, the advert is printed or the shelf is empty.','Shows the knock-on effect','For each change, show which promotion, shop and sale it affects, with two or three ready choices for the buyer.','b'],
+n2:[3,'You find out about poor quality or short packing after the goods have crossed the sea, when it is too late to fix.','Checks cartons by phone video','The factory films the packed cartons. AI counts them and checks labels and visible faults before the ship leaves.','c'],
+o1:[2,'Papers that do not match the cartons slow down customs, the warehouse and payment.','Checks papers against each other','Compare order, packing list, invoice and labels before the goods leave, and ask the supplier to fix them.','a'],
+o2:[2,'News of a delay arrives late, and someone must work out by hand what is inside each container.','Ranks delays by damage','Turn “the ship is late” into “these 14 products run out in week 46”, worst first.','b'],
+p1:[3,'The date in the system is often just the date first promised. Everyone plans around something that is not true.','Warns before the supplier does','Learn each supplier’s habits and warn that a confirmed date is likely to slip, before they say so.','a'],
+p2:[2,'One wrong code can hold a container, and storage fees grow every day. Overpaid duty often goes unnoticed.','Looks back for overpaid duty','Recheck old declarations for wrong codes and duty that could be claimed back. A broker confirms each one.','a'],
+q1:[3,'Counting is rushed. Damage and short deliveries are noted badly, so the claim is lost later.','Turns dock photos into claims','Cameras count and photograph cartons as they arrive. Missing or damaged ones start a claim the same day.','a'],
+r1:[2,'Stock is shared out by fixed rules, so some shops get too much and others too little.','Explains each split','Say in plain words why each shop gets its share, so shop teams can correct it.','b'],
+r2:[3,'Gathering proof for one small shortage can cost more time than it is worth, so small losses are let go.','Makes tiny claims worth it','Prepare every claim, however small, and group them by supplier so that nothing is too small to chase.','b'],
+r3:[3,'Finance cannot see why the numbers differ, so invoices wait or are paid wrongly.','Finds the cause, not just the gap','Spot that 14 mismatches share one cause, such as an old price list, and fix it once.','b'],
+s3:[1,'Mostly smooth. The pain is a forgotten credit or a missed early-payment discount.','Little to add','Set payment rules do this well. AI is more useful in the checks before it.','n'],
+s2:[1,'Vans go out part empty, or a cage goes to the wrong shop.','Little to add','Planning software and barcode scans already solve most of this.','n'],
+s1:[2,'The page is live but nobody knows, or the product is in stock but the page is not ready.','Checks the site like a customer','An agent visits the site each day, tries to find and buy new products, and reports what is broken.','b'],
+t1:[2,'Stock sits in the back room while the shelf is empty. Staff do not know what to fill first.','Ranks the jobs by lost sales','Tell staff which five products to fill now, based on what is selling this hour.','b'],
+a1:[2,'Customers describe what they need, but search boxes want exact words. They leave without telling you why.','Understands the need','Let people say, “a quiet gift for a five-year-old, under £20”, and keep what they asked for as a signal to buyers.','a'],
+a2:[3,'The site shows stock that is not really there. The customer finds out after paying or travelling.','Shows how sure it is','Estimate how likely it is that the item is really on the shelf, and hide or label the doubtful ones.','b'],
+a3:[3,'An empty shelf is easy to see, but the cause may be weeks back and in another team’s system.','Answers “why is this empty?”','Trace one empty shelf back through shop, warehouse, supplier and order, and name the cause.','a'],
+b1:[1,'People leave when delivery is slow, costly or unclear.','Gives an honest date','Predict the real delivery day for this address, not a wide window.','a'],
+b2:[2,'Good customers are refused by mistake, while clever fraud gets through.','Gives the refused a second look','Review refused orders and suggest which honest customers to win back.','b'],
+b3:[1,'Mostly smooth. Queues and unknown barcodes are the main pain.','Little to add','A photo can identify an item with no barcode, but good item set-up fixes the cause.','n'],
+c1:[1,'Mostly smooth, and it must be exact.','Little to add','This should follow fixed rules. AI guesses do not belong here.','n'],
+c2:[1,'Finding why the bank and sales totals differ can take hours.','Explains the gap','Suggest the likely reason for each difference, for finance to confirm.','a'],
+u1:[3,'Price cuts come too late, or are too deep. Few teams have time to learn why a product failed.','Explains why it failed','Join sales, reviews, stock gaps and rival prices to say whether it was the price, the product or an empty shelf.','b'],
+d2:[2,'Staff hunt for items that the system says are there. Orders are cancelled after the customer was told yes.','Predicts what will not be found','Use past failed picks to spot doubtful stock, and send the order to a safer shop.','b'],
+d3:[1,'Wrong items and poor packing lead to returns.','Little to add','Scanning and camera checks at the packing bench already solve most of this.','n'],
+d1:[2,'Customers ask “where is my order?” because the messages are vague or late.','Tells them first','Notice that an order will be late and offer a choice before the customer has to ask.','b'],
+e1:[2,'When something arrives late or broken, the retailer often hears nothing. The customer just does not come back.','Notices silent trouble','Spot orders that probably went badly, and check in with the customer first.','b'],
+f1:[2,'The customer must explain, print and queue. The retailer learns only “changed my mind”.','Solves it without a return','Ask a few questions and offer a fix, a part or a partial refund when the item does not need to come back.','a'],
+f2:[3,'The real reason is lost, so a faulty batch keeps selling and keeps coming back.','Spots a bad batch early','Read return notes, reviews and photos together, link them to one supplier order, and warn before the next order is placed.','a'],
+g2:[1,'Mostly smooth. Waiting is the main complaint.','Little to add','Fixed rules can refund trusted customers straight away.','n'],
+g1:[2,'Someone must decide what each item is worth. Items lose value while they wait.','Values an item from photos','Judge condition from photos and suggest the best route: shelf, discount, repair or claim.','b'],
+h1:[3,'One small counting error spreads. The system then thinks there is stock and never reorders.','Finds stock that is not real','Spot products that “have stock” but have stopped selling, and ask staff to count only those.','a'],
+h2:[3,'Money owed by suppliers is spread across contracts, emails and faulty items. Most teams cannot say how much is missing.','Finds money you are owed','Read every contract and email, compare them with what was paid, and list missed rebates, penalties and credits with proof.','a'],
+i4:[2,'Suppliers doubt claims with weak proof, so both sides argue for weeks.','Settles small claims','The supplier’s agent and the retailer’s agent compare proof and settle small claims within limits set by people.','c'],
+z1:[3,'Lessons live in people’s heads. When a buyer leaves, years of knowledge leave too.','Remembers for the team','Keep a record of each decision, the reason and the result, and bring it up when the same choice returns.','a']};
+const RD={a:'On sale in some form today',b:'Can be built now; we have not checked who sells it',c:'Early: needs a careful test',n:'AI is not really needed'};
+const TEN={
+j2:['It copies opinions, not real spending. Use it to drop weak ideas, never to choose alone.','One <a href="https://arxiv.org/abs/2510.08338">early study of 57 personal care surveys</a> came close to human answers. <a href="https://asianews.network/?p=310748">Retailers in South Korea</a> are already testing products this way.'],
+k1:['Public price indexes are averages, so the result is a good question for the supplier and not proof.','Duvo already offers <a href="https://docs.duvo.ai/user-guide/skills/available-skills/should-cost-grocery">this check for groceries</a>. We found less for goods other than food.'],
+k4:['A missed rule is serious, so an expert must confirm the list.','<a href="https://www.complir.io/resources/guides/product-compliance-management">Complir, a compliance software company</a>, describes linking each rule change to the products affected. New EU rules on digital product passports will make this more pressing.'],
+m1:['Say clearly that it is an AI, follow local call rules, and confirm the answer in writing.','AI already <a href="https://ttnews.com/articles/ai-takes-call-2026">makes calls in freight</a>, and <a href="https://salesix.ai/usecases/manufacturing-supplier-coordination">some companies offer calls to suppliers</a>. We found no named customer with proven results.'],
+n2:['A film shows only what the factory chooses to show. High-risk goods still need a real inspection.','At least one small company, <a href="https://beforeitships.com/">BeforeItShips</a>, is building this for factory photos. We found no large retailer using it.'],
+p1:['It needs a year or two of clean delivery records, and it will sometimes be wrong.','SAP already sells a feature that <a href="https://www.sap.com/products/erp/s4hana-cloud-private-edition-supplier-delivery-date-prediction.html">predicts supplier delivery dates</a>. Other tools <a href="https://www.scmr.com/article/where-ai-is-delivering-value-in-supply-chains">flag open orders likely to be late</a>, and one user says warnings come four to six days before the delivery date. We found no published retail results.'],
+q1:['It sees the outside of the carton, not what is inside.','<a href="https://roboflow.com/ai/damaged-carton-inspection">Camera tools for damage</a> are on sale, and <a href="https://ifactoryapp.com/ai-vision-camera/ai-vision-automated-receiving-inspection-warehouses">one company says</a> its reports can start a supplier claim. We found no independent results.'],
+f2:['Return notes are messy, so a person should look at the items before blaming a supplier.','<a href="https://www.claimlane.com/resources/blog/ai-supplier-quality-scoring">Claimlane</a> and others offer parts of this. The hard part is that batch numbers are often not recorded.'],
+h2:['Old or missing contracts leave gaps, and suppliers will challenge weak claims.','WorldCC and Ironclad, which sells contract software, estimate that companies lose <a href="https://www.digitaljournal.com/business/contracts-signed-value-lost-how-businesses-are-leaking-11-of-spend/article">about 11% of contract value</a> after signing, across all industries. PRGX and Duvo already do part of this for retailers, mostly by checking paid invoices.'],
+z1:['People must agree to record their reasons, and private messages need care.','Retail software companies such as <a href="https://www.impactanalytics.ai/blog/agentic-decision-intelligence">Impact Analytics</a> say their agents remember past decisions and results. We found no outside proof of how well it works.']};
+const HW={3:['High pain','var(--p3)'],2:['Some pain','var(--p2)'],1:['Low pain','var(--box)']};
+const LV={3:['SOP','Set procedure','var(--s3)'],2:['Part SOP','Partly set procedure','var(--s2)'],1:['Judgement','Mostly judgement','var(--s1)']};
+const PR={
+duvo:['Duvo','a',1,'Retailers and consumer goods companies','AI agents that work across SAP, supplier portals, spreadsheets and email. Its customer stories cover chasing supplier confirmations and disputing wrong invoices. It also offers a check of supplier price rises for groceries.','https://www.duvo.ai/customer-stories'],
+sapb:['Custom agents built on SAP','a',0,'Single companies, built with an SAP partner','Promocean (a Li & Fung company) reads supplier emails and suggests the next step. Lemvigh-Müller, a Danish wholesaler, matches supplier confirmations to orders.','https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/'],
+srcd:['SourceDay','a',0,'Manufacturers and distributors','Sends orders, chases confirmations and accepts or rejects small changes by set rules.','https://sourceday.com/ai-agents/'],
+evol:['Evolinq','a',0,'Manufacturers','Emails orders to suppliers, reads replies in any format, flags changes and writes dates back to the ERP.','https://evolinq.io/solutions/purchase-order-automation'],
+dide:['Didero','a',0,'Manufacturers and distributors','Handles supplier messages, order tracking and exceptions. Raised $30m in February 2026.','https://techcrunch.com/2026/02/12/didero-lands-30m-to-put-manufacturing-procurement-on-agentic-autopilot/'],
+turi:['Turian','a',0,'Not clear from its page','Answers supplier emails and updates the order in the ERP once a confirmation is accepted.','https://www.turian.ai/use-cases/automated-supplier-communication'],
+msft:['Microsoft Dynamics 365 Procurement Agent','p',0,'Companies on Dynamics 365','Drafts chasing emails and reads supplier replies. Microsoft still calls it a preview.','https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-supplier-com-follow-up'],
+sapd:['SAP supplier delivery date prediction','a',0,'Companies on SAP S/4HANA','Predicts when a supplier will deliver each order line, using past deliveries. It is a feature inside SAP.','https://www.sap.com/products/erp/s4hana-cloud-private-edition-supplier-delivery-date-prediction.html'],
+sapl:['SAP Purchase Order Lifecycle Management Agent','p',0,'Companies on SAP cloud systems','Finds late or at-risk deliveries and suggests what to do. SAP is releasing it in phases, so check whether your version has it.','https://www.sap.com/norway/products/spend-management/purchase-order-lifecycle-management-agent.html'],
+sapo:['SAP Order Confirmation Collaboration Agent','p',0,'Companies on SAP Business Network','Confirms orders automatically when they meet set rules. SAP pages give two dates: late 2026 and early 2027.','https://www.sap.com/use-cases/joule-assistant/business-network-ai'],
+leve:['Leverage','e',0,'Mid-sized manufacturers','Tracks open orders and sends automatic follow-ups to suppliers.','https://softwarefinder.com/artificial-intelligence/leverage-ai'],
+sap:['SAP and other ERPs','e',1,'Most large retailers','The main system where the record is kept.',''],
+edi:['EDI networks (SPS Commerce, TrueCommerce)','e',1,'Retailers and their suppliers','Carry orders, confirmations, shipping notices and invoices between systems.',''],
+sps:['SPS Commerce MAX','a',1,'Suppliers and retailers on its network','Warns of likely problems with shipping notices, labels and order rules.','https://www.digitalcommerce360.com/2026/02/10/sps-commerce-max-ai-fulfillment-edi/'],
+blue:['Blue Yonder','a',1,'Large retailers and manufacturers','Forecasting and stock planning, with agents added in 2026, including one for stockouts.','https://blueyonder.com/media/2026/blue-yonder-expands-agentic-ai-and-mobile'],
+relx:['RELEX','a',1,'Retailers, strong in grocery','Forecasting and ordering, with agents for tasks such as shelf plans and promotions.','https://www.modernretail.co/technology/ai-is-now-doing-parts-of-merchants-jobs-managing-products-and-vendors/'],
+o9:['o9 Solutions','a',1,'Large retailers and brands','Season, range and budget planning. It has shown agents that automate budget planning.','https://o9solutions.com/solutions/merchandising/'],
+tool:['Toolio','e',1,'Mid-sized retailers and brands','Budget, range and stock-sharing plans. Its first agent fixes product data; more are listed as coming soon.','https://toolio.com/ai-agents'],
+anap:['Anaplan','e',1,'Large companies','Budget and finance planning.',''],
+sapr:['SAP Retail Intelligence','p',1,'Retailers on SAP','Forecasting and stock planning. Promised for the first half of 2026; we could not confirm it is out.','https://news.sap.com/2026/01/nrf-2026-sap-builds-ai-retail-core/'],
+prof:['Profitmind','a',1,'Retailers','Agents for pricing, stock and range choices. Raised $9m.','https://newmarketpitch.com/blogs/news/agentic-commerce-top-startups-fundraising'],
+revi:['Revionics','a',1,'Retailers','Several pricing agents working together, now on general sale.','https://revionics.com/blog/revionics-multi-agent-pricing-system-is-now-ga-heres-what-that-means-for-retail'],
+hype:['Hypersonix','a',1,'Retailers','AI pricing suggestions, promotions and markdowns.','https://ohsem.me/?p=190842'],
+comp:['Competera','e',1,'Retailers','Pricing based on demand and rivals’ prices.','https://www.cbinsights.com/company/competera'],
+cent:['Centric Software','e',1,'Fashion, home and other retailers','Product development and range planning.','https://www.raspberry.ai/blog/best-plm-software-for-retail-and-fashion'],
+bamb:['Bamboo Rose','a',1,'Retailers with their own brands','Product design, sourcing and supplier orders in one place, with an agent called Assist.','https://bamboorose.com/bamboo-rose-vs-tradebeyond/'],
+trad:['TradeBeyond','e',1,'Retailers and brands','Sourcing, orders and supplier checks, with AI risk scores and a chatbot.','https://www.tradebeyond.com/compare/inspectorio-vs-tradebeyond'],
+pact:['Pactum','a',1,'Large buyers, including Walmart and Otto Group','Negotiates payment terms and discounts with many smaller suppliers by chat.','https://chainstoreage.com/walmart-automates-supplier-negotiations'],
+gain:['Gain','p',1,'Large companies, including retailers','“AI employees” for sourcing and negotiation. Trials were reported at launch in 2025.','https://www.retailtechinnovationhub.com/category/funding/trigo-co-founder-michael-gabays-new-startup-gain-emerges-from-stealth-bags-seed-funding'],
+aken:['Akeneo','a',1,'Retailers and brands','Product information system with agents and a tool for collecting supplier data.','https://www.akeneo.com/blog/autumn-release-2026/'],
+sals:['Salsify','a',1,'Brands and retailers','Product content for many websites, with an AI assistant called Angie.','https://pimvendors.com/pim-solutions/compare/salsify-vs-syndigo'],
+synd:['Syndigo','a',1,'Brands and retailers','Product content and supplier data, with AI added in April 2026.','https://pimvendors.com/pim-solutions/compare/salsify-vs-syndigo'],
+insp:['Inspectorio','a',1,'Retailers such as Target and Tesco','Quality checks and safety paperwork, with an AI assistant called Paramo.','https://www.just-style.com/news/inspectorio-paramo-ai-supply-chain/'],
+qima:['QIMA','e',1,'Retailers and brands','Product testing. Its reports flow into Inspectorio.','https://www.qima.com/newsroom/news/inspectorio-and-qima-partner'],
+nexc:['Nexcade','a',0,'Freight forwarders','Agents that prepare freight quotes and prices. Raised $6m in July 2026.','https://theloadstar.com/ls_press_release/nexcade-raises-6m-to-build-ai-agents-for-freight-forwarders/'],
+four:['FourKites','a',0,'Companies that ship goods','AI booking for sea freight, announced in May 2026.','https://www.verkehrsrundschau.de/nachrichten/transport-logistik/fourkites-automatisiert-seefrachtbuchungen-mit-ki-3800377'],
+p44:['project44','a',0,'Companies that ship goods','Tracks shipments. One agent asks carriers about containers that missed their ship.','https://www.project44.com/press-releases/project44-launches-ai-ocean-exceptions-agent-to-autonomously-resolve-rolled-container-disruptions'],
+flex:['Flexport','a',0,'Importers','Freight and customs. AI suggests duty codes and a broker checks them.','https://finance.yahoo.com/technology/ai/articles/flexport-launches-technology-let-ai-160000388.html'],
+raft:['Raft','a',0,'Customs brokers and forwarders','Reads shipping papers and prepares customs entries.','https://raft.ai/resources/customs-ai-complexity'],
+klea:['KlearNow','a',0,'Importers and customs brokers','Turns trade papers into customs filings.','https://klearnow.ai/klearcustoms/'],
+manh:['Manhattan Associates','a',1,'Retailers and warehouses','Warehouse, order and store systems. Agents on sale since January 2026.','https://www.businesswire.com/news/home/20260108291205/en/Manhattan-Associates-Announces-Commercial-Availability-of-its-AI-Agent-Workforce/'],
+ewm:['SAP Extended Warehouse Management','e',1,'Large warehouses','Runs receiving, storing and picking.',''],
+zebr:['Zebra','a',1,'Shops and warehouses','Handheld scanners, plus an agent that spots shelf gaps from a photo.','https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2025/zebra-technologies-introduces-new-ai-solutions-to-empower-retail-frontline-operations.html'],
+zete:['ZetesAthena','e',1,'Shops','Store tasks on a handheld: receiving, tickets, counts and collection orders.',''],
+vic:['Vic.ai','a',0,'Finance teams in any industry','Reads invoices, matches them and suggests what to do with mismatches.','https://resources.rework.com/tools/ai-agents/best-ai-agents-for-accounts-payable-2026'],
+appz:['AppZen','a',0,'Finance teams in large companies','Investigates mismatches between order, receipt and invoice.','https://www.appzen.com/learn/how-ai-resolves-three-way-match-exceptions-accounts-payable'],
+coup:['Coupa','a',0,'Large companies in any industry','Company buying and invoices, with Navi agents for approvals and mismatches.','https://www.coupa.com/blog/september-2026-finance-automation/'],
+basw:['Basware','p',0,'Finance teams in large companies','Invoice agents announced in February 2026 and released in steps through the year.','https://thepaypers.com/fintech/news/basware-rolls-out-ai-agents-for-autonomous-invoice-processing'],
+spen:['Spendflo','a',0,'Company purchasing teams','Compares delivery notes with orders and sends mismatches to a person.','https://www.spendflo.com/agents/ai-receipt-matching-agent'],
+omni:['Omnipath','a',0,'Not clear from its page','Flags short deliveries and passes them on as a credit claim. A person files it.','https://omnipath.ai/agents/deliveries/'],
+prgx:['PRGX','e',1,'Large retailers','A checking service that looks back through old payments for missed credits and overpayments.','https://www.prgx.com/solutions/merchandising-category-management/retail-merchandise-profit-recoveries/'],
+enab:['Enable','e',1,'Distributors and retailers','Tracks supplier rebates and prepares the claims.','https://www.sap.com/belgie/products/financial-management/partners/enable-international-inc-enable-rebate-management-platform.html'],
+sfor:['Salesforce Agentforce Commerce','a',1,'Online retailers','A shopping assistant for customers and one for the online team.','https://www.salesforce.com/news/stories/agentforce-commerce-announcement/?bc=OTH'],
+sapc:['SAP Commerce Cloud','e',1,'Large online retailers','Runs the shop website. SAP is adding links for outside AI shopping agents.','https://news.sap.com/2026/01/agentic-ai-reshaping-commerce-discovery-payments-trust/'],
+flue:['Fluent Commerce','e',1,'Retailers','Decides which shop or warehouse sends each order. Now open to outside AI agents.','https://fluentcommerce.com/blog/ecommerce-humans-ai-agents-at-work/'],
+fort:['Forter','a',1,'Online retailers','Decides whether an order is fraud, including orders placed by AI agents.','https://www.retailtouchpoints.com/news/forter-introduces-new-capabilities-with-agentic-commerce-engine/621897/'],
+adye:['Adyen','e',1,'Retailers','Takes card payments in shops and online.',''],
+gk:['Till systems (GK Software, NCR Voyix)','e',1,'Shops','Run the till: scan, price, offers and receipt.',''],
+gorg:['Gorgias','a',1,'Online shops, mostly on Shopify','Answers customer questions, including where an order is.','https://www.eesel.ai/blog/best-ai-for-retail-customer-service'],
+sier:['Sierra','a',1,'Large consumer brands','Custom customer service agents.','https://www.eesel.ai/blog/best-ai-for-retail-customer-service'],
+zend:['Zendesk','a',1,'Companies of all kinds, including retail','Customer service desk with AI agents.','https://www.zendesk.com/service/ai/top-ai-agent-tools-for-e-commerce/'],
+narv:['Narvar','a',1,'Retailers','Delivery updates and returns. Its NAVI agent can approve or refuse claims.','https://www.digitalcommerce360.com/2026/02/16/ai-and-innovation-have-turned-online-returns-into-an-unlikely-revenue-accelerator/'],
+loop:['Loop Returns','a',1,'Online brands','Runs online returns, with AI checks for fraud.','https://itbrief.co.uk/story/loop-launches-ai-suite-to-cut-retailer-returns-costs'],
+happ:['Happy Returns (UPS)','p',1,'Online brands','Trialled AI fraud checks on returns in late 2025.','https://www.pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter/'],
+genp:['Genpact','a',0,'Consumer goods suppliers','Helps suppliers dispute money that retailers have deducted.','https://windowsforum.com/threads/genpacts-azure-agentic-ai-for-deductions-recovery-ai-agents-in-accounts-receivable.432975/']};
+const PL=Object.fromEntries(`i1 blue relx sapr
+i2 o9 prof tool
+i3 o9 anap tool
+j1 blue relx duvo prof sapr
+j2 cent
+j3 bamb trad cent
+k1 duvo pact gain
+k2 aken sals synd sap
+k3 aken sals synd
+k4 insp trad qima
+l1 sap coup:e
+l2 duvo srcd evol sap edi bamb:e trad
+m1 sapo edi
+m2 nexc four flex:e
+n1 duvo sapb srcd evol dide turi msft sapl leve
+n2 insp qima
+o1 sps edi
+o2 p44 flex:e
+p1 sapd evol duvo sapb srcd sapl p44:e sap
+p2 flex raft klea
+q1 ewm manh:e zebr:e zete
+r1 sap ewm manh:e
+r2 duvo spen omni
+r3 duvo vic appz coup spen basw sap
+s1 sapc
+s2 relx:e blue:e tool ewm manh:e
+s3 sap coup:e
+t1 zebr zete
+a2 sfor sapc
+a3 relx zebr
+b2 fort sapc adye
+b3 gk
+c1 flue manh:e sap
+c2 adye sap
+u1 revi prof relx hype comp
+d1 gorg sier zend narv
+d2 manh zete
+d3 manh ewm
+f2 narv loop happ
+g1 blue:e
+g2 narv
+h1 sap
+h2 duvo prgx enab
+i4 genp
+z1 blue:e relx:e o9:e`.split('\n').map(l=>{const[k,...r]=l.split(' ');return[k,r.map(x=>{const[a,t]=x.split(':');return[a,t||PR[a][1]]}).sort((a,b)=>'ape'.indexOf(a[1])-'ape'.indexOf(b[1]))]}));
+const nAI=id=>(PL[id]||[]).filter(x=>x[1]=='a').length,lvl=id=>nAI(id)>3?2:nAI(id)?1:0,CW=['var(--box)','var(--c1)','var(--c2)'],TY={a:'AI on sale now',p:'AI in trial, rolling out or announced',e:'Established product or service'};
+const lk=k=>PR[k][5]?`<a href="${PR[k][5]}">${PR[k][0]}</a>`:`<b>${PR[k][0]}</b>`;
+const who=id=>PL[id]?['a','p','e'].map(t=>{const l=PL[id].filter(x=>x[1]==t);return l.length?`<h5>${TY[t]}</h5><ul class="pl">${l.map(([k])=>`<li>${lk(k)}${PR[k][2]?'':' <small>not retail-specific</small>'}<br>${PR[k][4]}</li>`).join('')}</ul>`:''}).join(''):'<p>We did not find a product that is mainly about this step.</p>';
+const X0=150,W=170,G=66,H=94,LH=152,T=62,B=Object.fromEntries(N.map(n=>[n[0],n])),nx=n=>X0+(n[2]-1)*(W+G)+20,ny=n=>T+n[1]*LH+44;
+const TW=X0+21*(W+G)+20,TH=T+10*LH+6,occ=(l,c)=>N.some(n=>n[1]==l&&n[2]==c);
+const wr=(s,m)=>{const o=[''];for(const w of s.split(' ')){const k=o.length-1;(o[k]+' '+w).trim().length>m?o.push(w):o[k]=(o[k]+' '+w).trim()}return o};
+const gut={},chan={},inn={},out={};
+const path=([a,b])=>{const A=B[a],Z=B[b],ax=nx(A),ay=ny(A),zx=nx(Z),zy=ny(Z);
+ if(A[2]==Z[2]){const dn=Z[1]>A[1];let hit=false;for(let l=Math.min(A[1],Z[1])+1;l<Math.max(A[1],Z[1]);l++)if(occ(l,A[2]))hit=true;if(hit){const t=gut[A[2]]=(gut[A[2]]||0)+1,g=ax+W+8+((t-1)*9)%46;out[a]=(out[a]||0)+1;return`M${ax+W} ${ay+H/2-14}H${g}V${zy+H/2+38}H${zx+W+3}`}return`M${ax+W-18} ${dn?ay+H:ay}V${dn?zy-3:zy+H+3}`}
+ let clear=A[1]==Z[1];for(let c=A[2]+1;c<Z[2];c++)if(occ(A[1],c))clear=false;
+ const o=out[a]=(out[a]||0)+1,i=inn[b]=(inn[b]||0)+1;
+ if(clear)return`M${ax+W} ${ay+H/2}H${zx-3}`;
+ const sy=ay+H/2+[-14,14,-28,28,0][o-1],ey=zy+H/2+[-16,16,32][i-1],g=k=>{const t=gut[k]=(gut[k]||0)+1;return X0+k*(W+G)-G+20+8+((t-1)*9)%46};
+ if(Z[2]==A[2]+1)return`M${ax+W} ${sy}H${g(A[2])}V${ey}H${zx-3}`;
+ const cy=T+Z[1]*LH+8+7*((chan[Z[1]]=(chan[Z[1]]||0)+1)-1);
+ return`M${ax+W} ${sy}H${g(A[2])}V${cy}H${g(Z[2]-1)}V${ey}H${zx-3}`};
+const hue=['var(--h1)','var(--h2)','var(--h1)','var(--h2)','var(--h1)','var(--h2)','var(--h1)'];
+const map=(ai,sop,pro,pain)=>`<svg id="m" viewBox="0 0 ${TW} ${TH}" role="img" aria-label="Swimlane map of a retailer from planning and supplier order to sale and returns" font-family="Lexend,system-ui,sans-serif"><defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ink)"/></marker></defs>
+${L.map((l,i)=>`<rect x="0" y="${T+i*LH}" width="${TW}" height="${LH-4}" fill="var(--lane)"/>`).join('')}
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round" opacity=".78">${E.map(e=>`<path d="${path(e)}" marker-end="url(#ar)"/>`).join('')}</g>
+${N.map(n=>{const x=nx(n),y=ny(n),t=wr(n[3],18),s=pain?wr(PA[n[0]][2],22):pro&&PL[n[0]]?names(n[0]):wr(n[5],23),on=ai&&n[10],nu=pain&&TEN[n[0]],lv=pain?[HW[PA[n[0]][0]][0],0,HW[PA[n[0]][0]][1]]:pro?SOP[n[0]]&&[nAI(n[0])?nAI(n[0])+(nAI(n[0])>1?' AI tools':' AI tool'):'No AI tool',0,CW[lvl(n[0])]]:sop&&SOP[n[0]]&&LV[SOP[n[0]][0]];return`<g class="n" data-id="${n[0]}" tabindex="0" role="button" aria-label="Step ${no(n[0])}: ${n[3]}">${n[4]?`<text x="${x}" y="${y-7}" font-size="12.5" fill="var(--mute)" stroke="var(--lane)" stroke-width="5" paint-order="stroke">${n[4]}</text>`:''}<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="7" fill="${lv?lv[2]:'var(--box)'}" stroke="${on?'var(--red)':nu?'var(--blue)':'var(--ink)'}" stroke-width="${on||nu?3.5:1.5}"/><rect x="${x+8}" y="${y+3}" width="24" height="15" rx="3" fill="var(--ink)"/><text x="${x+20}" y="${y+14.5}" font-size="12" font-weight="600" text-anchor="middle" fill="var(--bg)">${no(n[0])}</text>${lv&&lv[0]?`<text x="${x+38}" y="${y+14.5}" font-size="12" font-weight="600" fill="var(--ink)">${lv[0]}</text>`:''}${t.map((q,k)=>`<text x="${x+10}" y="${y+32+k*17}" font-size="15" font-weight="600" fill="var(--ink)">${q}</text>`).join('')}${s.map((q,k)=>`<text x="${x+10}" y="${y+35+t.length*17+k*15}" font-size="12.5" fill="var(--mute)">${q}</text>`).join('')}${on?`<rect x="${x+W-65}" y="${y+2}" width="58" height="15" rx="4" fill="var(--red)"/><text x="${x+W-36}" y="${y+13.5}" font-size="12" font-weight="600" text-anchor="middle" fill="var(--bg)">AI help</text>`:''}${nu?`<rect x="${x+W-55}" y="${y+2}" width="48" height="15" rx="4" fill="var(--blue)"/><text x="${x+W-31}" y="${y+13.5}" font-size="12" font-weight="600" text-anchor="middle" fill="var(--bg)">Top 10</text>`:''}</g>`}).join('')}<g id="lh"><rect y="${T}" width="${X0-6}" height="${TH-T}" fill="var(--bg)"/>${L.map((l,i)=>`<rect x="0" y="${T+i*LH}" width="${X0-10}" height="${LH-4}" fill="var(--ink)"/>${wr(l,12).map((s,k)=>`<text x="14" y="${T+i*LH+62+k*20}" font-size="16" font-weight="600" fill="var(--bg)">${s}</text>`).join('')}`).join('')}</g><g id="ph"><rect width="${TW}" height="${T-4}" fill="var(--bg)"/>${P.map(([t,a,b],i)=>`<rect x="${X0+(a-1)*(W+G)}" y="0" width="${(b-a+1)*(W+G)}" height="${T-10}" fill="${hue[i]}"/><text x="${X0+(a-1)*(W+G)+20}" y="34" font-size="22" font-weight="700" fill="var(--ink)">${i+1}. ${t}</text>`).join('')}</g></svg>`;
+const SH={sapd:'SAP',sapl:'SAP agent',sapb:'Built on SAP',msft:'Microsoft',sapo:'SAP (coming)',sap:'ERP',edi:'EDI networks',ewm:'SAP EWM',sfor:'Salesforce',sapc:'SAP Commerce',manh:'Manhattan',gk:'GK, NCR Voyix',sapr:'SAP (coming)',cent:'Centric',sps:'SPS Commerce',o9:'o9',loop:'Loop',happ:'Happy Returns',zete:'Zetes',flue:'Fluent'};
+const names=id=>{const l=PL[id].map(x=>SH[x[0]]||PR[x[0]][0]);let k=l.length;for(;k;k--){const s=wr(l.slice(0,k).join(', ')+(k<l.length?` +${l.length-k}`:''),22);if(s.length<3&&s.every(q=>q.length<23))return s}return[l.length+' products']};
+const $=i=>document.getElementById(i),wrap=$('wrap');let cur='';let z=innerWidth<700?.72:.8,ai=false,sop=false,pro=false,pain=false,view=0;
+const pin=()=>{$('lh').setAttribute('transform',`translate(${wrap.scrollLeft/z} 0)`);$('ph').setAttribute('transform',`translate(0 ${wrap.scrollTop/z})`)};wrap.addEventListener('scroll',pin,{passive:true});
+const size=()=>{const s=$('m');s.setAttribute('width',TW*z);s.setAttribute('height',TH*z);pin()};
+const draw=()=>{for(const o of[gut,chan,inn,out])for(const k in o)delete o[k];wrap.innerHTML=map(ai,sop,pro,pain);size();mark()};
+const zoom=v=>{const c=(wrap.scrollLeft+wrap.clientWidth/2)/z;z=Math.min(1.6,Math.max(.12,v));size();wrap.scrollLeft=c*z-wrap.clientWidth/2};
+const facts=n=>{const s=SOP[n[0]];return`<dl>${PL[n[0]]?`<div><dt>Products here now</dt><dd>${PL[n[0]].map(([k,t])=>PR[k][0]+(t=='a'?' (AI)':t=='p'?' (AI, not fully out)':'')).join(', ')}</dd></div>`:''}<div><dt>Who does it</dt><dd>${n[7]}</dd></div>${n[8]?`<div><dt>What is recorded</dt><dd>${n[8]}</dd></div>`:''}${n[10]?`<div><dt class="ai">Where an AI agent could help</dt><dd>${n[10]}</dd></div>`:''}${s?`<div><dt><mark style="background:${LV[s[0]][2]}">${LV[s[0]][1]}</mark></dt><dd>Routine part: ${s[1][0].toLowerCase()+s[1].slice(1)}</dd></div><div><dt>When a person decides</dt><dd>${s[2]}</dd></div><div><dt>Why it has this label</dt><dd>${WHY[n[0]][0]}</dd></div>`:''}${AIW[n[0]]?`<div><dt class="ai">Why AI help is needed</dt><dd>${AIW[n[0]][0]}</dd></div><div><dt>What stays with a person</dt><dd>${AIW[n[0]][1]}</dd></div><div><dt>How strong is the case for AI?</dt><dd>${AIW[n[0]][2]}</dd></div>`:s?`<div><dt>Why there is no AI tag</dt><dd>${NOX[n[0]]||NOAI[WHY[n[0]][1]]}</dd></div>`:''}</dl>`};
+const mark=()=>{for(const g of wrap.querySelectorAll('.n'))g.classList.toggle('sel',g.dataset.id==cur)};
+const show=id=>{cur=id;const n=B[id],s=SOP[id],w=WHY[id],a=AIW[id],q=(h,p)=>p?`<h4>${h}</h4><p>${p}</p>`:'';
+const why=(s?q({3:'Why it is SOP',2:'Why it is only part SOP',1:'Why it is judgement'}[s[0]],w[0]):q('Why it has no label','This is something the customer does. The retailer can guide it but cannot set the steps.'))+
+(a?`<div class="aib">${q('Why AI help is needed',a[0])+q('What the agent would do',n[10])}</div>`:s?q('Why there is no AI tag',NOX[id]||NOAI[w[1]]):''),pw=s||PL[id]?`<h4>Products at this step</h4>${who(id)}`:'';
+const z0=PA[id],pn=q('Why it hurts',z0[1])+`<div class="nw">${q(z0[4]=='n'?'Could AI add more?':'What else AI could do',z0[3])}<p class="rd">${RD[z0[4]]}</p>${TEN[id]?q('The catch',TEN[id][0])+q('What we found',TEN[id][1]):''}</div>`;const at=no(id),ph=P.findIndex(p=>n[2]>=p[1]&&n[2]<=p[2]);$('pin').innerHTML=`<p class="at">Step ${at} of ${Q.length} · ${P[ph][0]}</p><h3 id="pt">${n[3]}</h3><div class="tags">${s?`<span style="background:${LV[s[0]][2]}">${LV[s[0]][0]}</span>`:'<span>Customer’s own action</span>'}${a?'<span style="border-color:var(--red)">AI help</span>':''}</div><p>${n[6]}</p>`+(pain?q('What goes wrong',n[9])+pn:pro?pw:view?why:q('Who does it',n[7])+q('What goes wrong',n[9])+pn)+
+`<details><summary>${pro?'Why it has its labels, and more detail':view&&!pain?'Products at this step, and more detail':'More about this step'}</summary>${pain?why+pw:pro?pn+why:view?pn+pw:why+pw}${(s?q('Routine part',s[1])+q('When a person decides',s[2]):'')+(a?q('What stays with a person',a[1])+q('How strong is the case for AI?',a[2]):'')+(view?q('Who does it',n[7]):'')+(view&&!pain?q('What goes wrong',n[9]):'')+q('What is recorded',n[8])}</details><div class="nx"><button id="pv"${at>1?'':' disabled'}>Previous</button><button id="nxt"${at<Q.length?'':' disabled'}>Next: ${at<Q.length?B[Q[at]][3]:'the end'}</button></div>`;$('pv').onclick=()=>go(Q[at-2]);$('nxt').onclick=()=>go(Q[at]);
+const p=$('panel');p.hidden=false;p.scrollTop=0;mark();if(innerWidth>640){const g=wrap.querySelector('.n.sel>rect').getBoundingClientRect(),W=p.offsetWidth+24;if(g.right+W>innerWidth&&g.left<W)wrap.scrollLeft+=g.left-wrap.getBoundingClientRect().left-150*z-8}place();if(innerWidth<=640){const d=wrap.querySelector('.n.sel>rect').getBoundingClientRect().bottom+14-p.getBoundingClientRect().top;if(d>0)scrollBy(0,d)}p.focus({preventScroll:true});$('pin').querySelector('details').ontoggle=place};
+const place=()=>{const p=$('panel');if(p.hidden)return;const g=wrap.querySelector('.n.sel>rect').getBoundingClientRect(),w=wrap.getBoundingClientRect(),W=p.offsetWidth,H=p.offsetHeight,m=12;
+if(innerWidth>640&&(g.right<w.left+120*z||g.left>w.right||g.bottom<Math.max(w.top,0)||g.top>Math.min(w.bottom,innerHeight)))return shut();
+const x=g.right+m+W<=innerWidth-m?g.right+m:g.left-m-W>=m?g.left-m-W:Math.max(m,innerWidth-W-m);
+p.style.left=x+'px';p.style.top=Math.max(m,Math.min(g.top-20,innerHeight-H-m))+'px'};
+const go=id=>{const n=B[id],k=innerWidth>640;wrap.scrollLeft=(nx(n)-X0-20)*z;wrap.scrollTop=Math.max(0,(ny(n)-T-44)*z-(k?wrap.clientHeight*.25:0));const r=wrap.querySelector(`[data-id=${id}]>rect`).getBoundingClientRect();if(!k||r.top<8||r.bottom>innerHeight-8)$('stage').scrollIntoView({behavior:'instant'});show(id)};
+const shut=back=>{if($('panel').hidden)return;const k=cur;$('panel').hidden=true;cur='';mark();if(back)wrap.querySelector(`[data-id=${k}]`).focus({preventScroll:true})};
+$('px').onclick=()=>shut(1);addEventListener('keydown',e=>{if(e.key=='Escape')shut(1)});addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('#panel,.n'))shut()});
+draw();wrap.addEventListener('scroll',place,{passive:true});
+wrap.onclick=e=>{const g=e.target.closest('.n');if(g)g.dataset.id==cur?shut():show(g.dataset.id)};
+wrap.onkeydown=e=>{const g=e.target.closest('.n');if(g&&(e.key=='Enter'||e.key==' ')){e.preventDefault();show(g.dataset.id)}};
+$('jump').innerHTML+=P.map((p,i)=>`<button id="j${i}">${p[0]}</button>`).join('');
+P.forEach((p,i)=>$('j'+i).onclick=()=>{if(z<.5)zoom(.8);wrap.scrollTo({left:((p[1]-1)*(W+G)+4)*z,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+$('zin').onclick=()=>zoom(z*1.25);$('zout').onclick=()=>zoom(z/1.25);$('fit').onclick=()=>{zoom(wrap.clientWidth/TW);wrap.scrollTo(0,0)};
+const flip=()=>{shut();sop=view==1;ai=view==2||view==3;pro=view==3;pain=view==4;for(let i=0;i<5;i++)$('v'+i).setAttribute('aria-pressed',i==view);for(const e of $('key').querySelectorAll('span:not(#kai)'))e.hidden=e.classList.contains('kh')?!pain:e.classList.contains('kp')?!pro:!sop;$('kai').hidden=!ai;$('key').hidden=!view;const l=wrap.scrollLeft,t=wrap.scrollTop;draw();wrap.scrollTo(l,t)};
+for(let i=0;i<5;i++)$('v'+i).onclick=()=>{view=i;flip()};flip();
+const inP=p=>N.filter(n=>n[2]>=p[1]&&n[2]<=p[2]).sort((a,b)=>no(a[0])-no(b[0]));
+$('ov').innerHTML=P.map((p,i)=>{const l=inP(p);return`<li><a href="#st${i}"><b>${i+1}. ${p[0]}</b><span>${OV[i]}</span><small>Steps ${no(l[0][0])} to ${no(l[l.length-1][0])}</small></a></li>`}).join('');
+$('prods').innerHTML=P.map(p=>{const m={};for(const n of N)if(n[2]>=p[1]&&n[2]<=p[2])for(const[k,t]of PL[n[0]]||[]){(m[k]=m[k]||{t:'e',s:[]}).s.push(n[3]);if('ape'.indexOf(t)<'ape'.indexOf(m[k].t))m[k].t=t}const l=Object.entries(m).sort((a,b)=>'ape'.indexOf(a[1].t)-'ape'.indexOf(b[1].t));return`<details><summary><b>${p[0]}</b> <span>${l.length} products, ${l.filter(x=>x[1].t=='a').length} with AI on sale</span></summary>`+l.map(([k,v])=>`<div class="step"><div>${lk(k)}<span>${TY[v.t]}</span></div><div>${PR[k][4]}<dl><div><dt>Where on the map</dt><dd>${v.s.join(', ')}</dd></div><div><dt>Who it serves</dt><dd>${PR[k][3]}</dd></div></dl></div></div>`).join('')+'</details>'}).join('');
+$('hurt').textContent='We rated '+N.filter(n=>PA[n[0]][0]==3).length+' of the 49 steps as high pain. '+N.filter(n=>PA[n[0]][0]==3&&no(n[0])<29).length+' of them come before the product reaches the shelf.';
+$('ten').innerHTML=Q.filter(i=>TEN[i]).map((i,k)=>`<div class="step"><div><b>${k+1}. ${PA[i][2]}</b><span>Step ${no(i)}: ${B[i][3]}</span><span class="rd">${RD[PA[i][4]]}</span></div><div><p><strong>The pain:</strong> ${PA[i][1]}</p><p><strong>The idea:</strong> ${PA[i][3]}</p><p><strong>The catch:</strong> ${TEN[i][0]}</p><p><strong>What we found:</strong> ${TEN[i][1]}</p></div></div>`).join('');
+$('rdy').innerHTML=['a','b','c','n'].map(r=>`<h3>${RD[r]}</h3><ul>${Q.filter(i=>!TEN[i]&&PA[i][4]==r).map(i=>`<li>${no(i)}. ${B[i][3]}: ${r=='n'?PA[i][3]:PA[i][2]}</li>`).join('')}</ul>`).join('');
+$('hot').textContent=N.filter(n=>lvl(n[0])==2).sort((a,b)=>nAI(b[0])-nAI(a[0])).map(n=>`${n[3]} (${nAI(n[0])})`).join(', ')+'. The number is how many AI tools we found on sale.';
+$('grp').innerHTML=[3,2,1].map(k=>{const l=N.filter(n=>SOP[n[0]]&&SOP[n[0]][0]==k).sort((a,b)=>no(a[0])-no(b[0]));return`<div style="--c:${LV[k][2]}"><h3>${LV[k][1]}: ${l.length} steps</h3><p>${l.map(n=>no(n[0])+'. '+n[3]).join('<br>')}</p></div>`}).join('');
+$('steps').innerHTML=P.map((p,i)=>{const l=inP(p);return`<details id="st${i}"${i?'':' open'}><summary><b>${i+1}. ${p[0]}</b> <span>Steps ${no(l[0][0])} to ${no(l[l.length-1][0])}</span></summary><p class="lead">${OV[i]}</p>`+l.map(n=>`<div class="step"><div><b>${no(n[0])}. ${n[3]}</b><span>${L[n[1]]}</span></div><div>${n[6]}<p class="bad"><strong>What goes wrong:</strong> ${n[9]}</p><p class="bad"><strong>Why it hurts:</strong> ${PA[n[0]][1]}</p><p class="bad"><strong>${PA[n[0]][4]=='n'?'Could AI add more?':'AI idea:'}</strong> ${PA[n[0]][3]} <em>${RD[PA[n[0]][4]]}.</em></p><details class="more"><summary>More about this step</summary>${facts(n)}</details></div></div>`).join('')+'</details>'}).join('');
+const openTo=()=>{const e=/^#st\d$/.test(location.hash)&&$(location.hash.slice(1));if(e){e.open=true;e.scrollIntoView()}};addEventListener('hashchange',openTo);$('ov').onclick=e=>{const a=e.target.closest('a');if(a&&a.hash==location.hash){e.preventDefault();openTo()}};openTo();
+const ds=[...$('steps').querySelectorAll(':scope>details')],lab=()=>{$('all').textContent=ds.every(d=>d.open)?'Close all':'Open all'};
+$('all').onclick=()=>{const o=!ds.every(d=>d.open);for(const d of ds)d.open=o;lab()};for(const d of ds)d.ontoggle=lab;
+$('docs').innerHTML=[['Purchase order','Retailer to supplier','500 at £9.80, due 1 September'],['Confirmation','Supplier to retailer','500 at £9.80, due 1 September'],['Shipping notice','Supplier to warehouse','500 in 50 cartons'],['Bill of lading','From the shipping line or forwarder','50 cartons loaded'],['Import declaration','Broker to customs','Value, product code, duty and VAT'],['Goods receipt','Counted by the warehouse','460 arrived, 40 missing',1],['Invoice','Supplier to finance','500 at £10.50 = £5,250',1],['Credit note','Supplier to finance','£742 taken off the bill']].map(d=>`<div class="${d[3]?'bad':''}"><strong>${d[0]}</strong><em>${d[1]}</em>${d[2]}</div>`).join('');
+$('year').innerHTML=[['January','Christmas returns and clearance. Trade fair season begins, and buyers see new products.'],['February to April','Buyers choose the autumn and Christmas range, agree terms and set up items.'],['April to June','Large orders go to factories. Spring and summer goods sell in the shops.'],['June to August','Factories make and ship Christmas goods. The buying team chases dates.'],['August to October','Containers arrive, warehouses fill, and shops change their displays.'],['November and December','Black Friday and Christmas. Fast refills, long hours and little time to fix a missing order.']].map(y=>`<div class="yr"><b>${y[0]}</b><div>${y[1]}</div></div>`).join('');
+$('gl').innerHTML=[['ERP','The main business system that holds products, stock, orders and money. SAP is one.'],['SKU','One exact product, such as a red T-shirt in size M.'],['Replenishment','Buying or moving more of a product already on sale.'],['PO','Purchase order: the retailer’s official order to a supplier.'],['EDI','A direct computer link for sending orders and invoices.'],['Lead time','Days between placing an order and receiving it.'],['MOQ','Minimum order quantity a supplier accepts.'],['Freight forwarder','A company that arranges the journey of goods.'],['Bill of lading','The carrier’s receipt for the cargo. It can also be needed to collect the goods.'],['Allocation','Deciding how much stock each shop gets.'],['Three-way match','Checking order, goods received and invoice agree.'],['Open to buy','Money still free to spend on stock, after orders already placed.']].map(g=>`<div><dt>${g[0]}</dt><dd>${g[1]}</dd></div>`).join('');
+}
+</script></body></html>
